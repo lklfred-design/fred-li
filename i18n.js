@@ -92,10 +92,22 @@
     { s: '#focus .card:nth-of-type(4) p', en: 'Patient capital for the next generation of sustainability and climate-impact founders.', zh: '以耐心资本支持新一代可持续发展与气候科技创始人。' },
 
     /* LinkedIn */
+    { s: '.nav-links a[href="#videos"], .nav-mobile a[href="#videos"]', en: 'Video', zh: '视频' },
     { s: '#posts .kicker', en: '— On LinkedIn —', zh: '— 领英动态 —' },
     { s: '#posts h2', en: 'Notes from the field', zh: '来自一线的笔记' },
     { s: '#posts .section-sub', en: 'Recent posts from <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a>.', zh: '来自 <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a> 的最新帖子。' },
     { s: '#posts .wall-cta a', en: 'See all activity on LinkedIn', zh: '在领英查看全部动态' },
+
+    /* Video section — LinkedIn embed + side text */
+    { s: '#videos .kicker', en: '— Video Notes —', zh: '— 视频笔记 —' },
+    { s: '#videos h2', en: 'From the deal table, in his own voice', zh: '来自交易一线的第一视角' },
+    { s: '#videos .section-sub', en: 'Short video reflections from <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a> on LinkedIn — venture capital, university spin-offs and the Greater Bay Area ecosystem.', zh: '来自 <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a> 的领英短视频——风险投资、大学衍生企业与大湾区生态。' },
+    { s: '.vid-tag', en: 'Featured', zh: '精选' },
+    { s: '.vid-title', en: 'Hong Kong doesn\'t lack capital — it lacks farmer-type investors', zh: '香港不缺钱，缺的是「农夫型」投资人' },
+    /* .vid-body-en and .vid-body-zh intentionally stay in their own languages (bilingual side-by-side, not toggled) */
+    { s: '.vid-pull', en: 'The buzz is the tide; staying is the shore.', zh: '热闹是潮水，留下来才是岸。' },
+    { s: '.vid-date', en: 'Aug 15, 2026 · <span class="vid-eng">12 reactions</span>', zh: '2026 年 8 月 15 日 · <span class="vid-eng">12 次互动</span>' },
+    { s: '.vid-link', en: 'Watch on LinkedIn →', zh: '在领英观看 →' },
 
     /* WeChat articles */
     { s: '#popular .kicker', en: '— 精选文章 —', zh: '— 精选文章 —' },
