@@ -1,5 +1,29 @@
 [
   {
+    "title": "《VC情商论》",
+    "date": "Aug 19, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WLoQs*y*iNyaTDw*mhWyzvNVzQT5*9z*1t60IArrluznj9elzKq71sN4-QqOwaRrZE16tuCHlxpD8koAy6wGmH&new=1",
+    "summary": "VC emotional intelligence: why building alliances and managing relationships matters as much as deal-making in venture capital.",
+    "type": "opinion",
+    "cover": "covers/art03.jpg"
+  },
+  {
+    "title": "一线VC投资人的「成狗」哲学",
+    "date": "Aug 16, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3UzY3M5CQp82HoRulk7GTRA2tnYVQstE6TLt52WQg9MCbJZ6ujTDrLbXymKYQAZxhQpXFv0yhCvgVtSW6cGTiSA&new=1",
+    "summary": "VC Daily No.87: the gritty, persistent mindset of frontline investors — what it takes to survive and thrive in the trenches of venture capital.",
+    "type": "opinion",
+    "cover": "covers/art06.jpg"
+  },
+  {
+    "title": "VC怎么看|胖东来为什么选择关店",
+    "date": "Aug 13, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WrZDOSVdmMkP1cC22ZbMq3P-S8UNSAKTkUg35G*t25DiulZXXgYMEQI*js31ODleYkcKgR62LrQ4PfA3dsDm8x&new=1",
+    "summary": "VC Daily No.85: why Pang Donglai (胖东来) is closing a 24-year-old store with 2 billion yuan in annual sales — a lesson in strategic retreat and long-term thinking.",
+    "type": "opinion",
+    "cover": "covers/art07.jpg"
+  },
+  {
     "title": "香港植物药的未来契机(下)",
     "date": "Jul 30, 2026",
     "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1785556591&ver=6877&signature=*ZWDuxMsVY-OjppbySOai*JWPMkQUTIR2gVQ8KqgkNwKLDvyx13qR4s4C0w06HcH1LfAg4MuFQ6TokFhdKBJdl36dei4QDm-3Etmhat9s5ud12qz*3UWdbYQRa4QnB0J&new=1",
@@ -118,5 +142,133 @@
     "summary": "梳理香港创科发展的资金、人才与制度血脉，看懂生态的底层结构。",
     "type": "analysis",
     "cover": "covers/art11.jpg"
+  },
+  {
+    "title": "人生折腾得越多越划算",
+    "date": "Mar 30, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WwbFrU2BYM4ZHTFICoOw8xcjz4T*swQjYlI8zKyJ3WqUB6QuX9vVDiN0eT1zljb*n2yltjb42*8LeubqKxRdiQ&new=1",
+    "summary": "Reflection on resilience: the more you hustle and endure, the more it pays off — a VC perspective on grit and reinvention.",
+    "type": "opinion",
+    "cover": "covers/art07.jpg"
+  },
+  {
+    "title": "让创投的归创投,招商的归招商",
+    "date": "Mar 28, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3UxTtpPd01TtCK4v53iJBXceDKTaxceXtmss*Bb8Jo2ynktPegzDoI5kRERN7qOzG*NfhAFSUrFIJgdGFS2a3rP&new=1",
+    "summary": "Drawing clear boundaries between venture capital and government investment promotion: the first shot fired in China's VC industry to separate return requirements from policy mandates.",
+    "type": "analysis",
+    "cover": "covers/art04.jpg"
+  },
+  {
+    "title": "中国力拉满!最近外网有个词太火:Chinamaxxing",
+    "date": "Mar 27, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WjhETTflyBvin7QAUU8PzC1JwhYjwqHZs-YWW8AOZMGONqkxC90VxH6tLVyB4W0jg6fNfVkVs9UuLx3CPuRrAE&new=1",
+    "summary": "Hosting an LBS MBA delegation in Hong Kong: observing the global fascination with 'Chinamaxxing' and what it means for China's innovation ecosystem.",
+    "type": "opinion",
+    "cover": "covers/art10.jpg"
+  },
+  {
+    "title": "香港大学联名风投基金落地了",
+    "date": "Mar 24, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3XRE8Q6VKnlKxAXzHXuZmfwZ6ydnuujZI6iJV-DM3u1L1687v6uL5ckJqjzrdc4vxrGBVSWe7TrmvfDgC1qvzVo&new=1",
+    "summary": "The Gobi-HKU joint venture fund officially launches: a milestone in university-industry collaboration for Hong Kong's innovation ecosystem.",
+    "type": "report",
+    "cover": "covers/art01.jpg"
+  },
+  {
+    "title": "AI制药的\"第二春\"来了,这次不一样",
+    "date": "Mar 22, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3VvEIbwhBniI9hcfu6VuOfAmDuqpx4qA6-M2RXGmQ*3*ItHHkoqZx*JXHIcJ8QDv1pf*E6R3eLqQw09jI8lh2AD&new=1",
+    "summary": "AI drug discovery's second wave: why this cycle is different and what it means for biotech investors and founders in Hong Kong and the GBA.",
+    "type": "analysis",
+    "cover": "covers/art02.jpg"
+  },
+  {
+    "title": "后红筹时代,VC/PE的退出路怎么走 | 李佛深度解读",
+    "date": "Mar 20, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3XH7Omld5o71hGr5ZOn-LnO7vHlelHDidszUcCXDkw*GVTTJpIPKKkkqUUB7VnPxTVtFtXaTj4PpBwmSlY5EfWp&new=1",
+    "summary": "Deep dive on red-chip restructuring: how VC/PE exit strategies are evolving in the post-red-chip era, with legal annotations and practical guidance.",
+    "type": "analysis",
+    "cover": "covers/art08.jpg"
+  },
+  {
+    "title": "一人公司时代,什么能力最值钱",
+    "date": "Mar 18, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WhZxmshNcY1bLLPBmPpzQ7x2C0YSxMQ4CrTB7QmunCWNrH*o9pg0p*gI8U9OfbpENzi59YzXxQaKygmZBsDUtP&new=1",
+    "summary": "In the era of one-person companies, what skills matter most? Reflections from the Hong Kong Science Park on solo entrepreneurship, adaptability, and value creation.",
+    "type": "opinion",
+    "cover": "covers/art09.jpg"
+  },
+  {
+    "title": "当token成本从100块降到3块",
+    "date": "Mar 17, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3Uz7lCW9WGP46GlJwQF2yi7bnP-sx-WLtnXh43ijJhveUfvDHKwYkKHmc-ZZJkpRloa*pfiNAvL2W6N44vCYIZL&new=1",
+    "summary": "NVIDIA GTC 2026 reflections: the dramatic collapse in token costs and what it means for AI infrastructure, investment frameworks, and startup economics.",
+    "type": "analysis",
+    "cover": "covers/art05.jpg"
+  },
+  {
+    "title": "把AI切成五层蛋糕,VC该吃哪一层?",
+    "date": "Mar 16, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WKVz7Gfs3xQy2wcM*NZIAoL*kVqXmjdOT2rfyOEox3q4utb-nHfDVPhlI6XHaAg2YW-LjHsBqHMzO7wYF44pAP&new=1",
+    "summary": "Slicing the AI stack into five layers: which layer should venture capital focus on? A framework for navigating the AI investment landscape from chips to applications.",
+    "type": "analysis",
+    "cover": "covers/art10.jpg"
+  },
+  {
+    "title": "耐心资本,正在向大学靠拢",
+    "date": "Mar 15, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3XZ9UqZ93cQxDeQKCU2cPJtX3B27dFA4cFjlIxKkQLJ091SwykCl0fr*eps7L4Uti2PZUrnAF*UKiGlOHojr3h3&new=1",
+    "summary": "Patient capital is moving closer to universities: a seminar with HKU Super Angel Network (SAN) bringing together 50+ angels and VCs to explore university-linked investment.",
+    "type": "analysis",
+    "cover": "covers/art00.jpg"
+  },
+  {
+    "title": "石油危机链式反应:中东战火的创投启示录",
+    "date": "Mar 12, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3Vy8Vu9EgwfljXEUyr10HT45rGBtc6oqQAcCrTJOktjhG2ishUxTYN9X0ojVxesDUh5K5NaikpuWdZETYN1YggL&new=1",
+    "summary": "Geopolitical cascade analysis: what Middle East conflict and oil shocks mean for venture capital portfolios, supply chains, and global investment strategies.",
+    "type": "analysis",
+    "cover": "covers/art11.jpg"
+  },
+  {
+    "title": "投后复盘 | 从星睿看香港的太空科技起航",
+    "date": "Mar 11, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3U8*SymKlvQYQU518oa3ho5XdP3tRhb-r-9QuGrPdY1Qi0BnoJDB1SME0MmCAOkEpMzTTTgxOwPDYCfXyxoV4RU&new=1",
+    "summary": "Post-investment review: how Starry AI (星睿云智) is pioneering Hong Kong's commercial weather-satellite industry with VC backing from Gobi Partners.",
+    "type": "review",
+    "cover": "covers/art00.jpg"
+  },
+  {
+    "title": "FDA悄然松绑、爆款产品吸金十亿:香港正在成为细胞基因疗法的风暴眼?",
+    "date": "Mar 5, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3VWpYNl3emXn*d1AzY3TO9dkgZK1VmNlTyVI2QYzJWM6QK4-3lLHYjWsj-ntF10oc3Xa9ULYMvkK*zxdcRrlS04&new=1",
+    "summary": "FDA relaxations and blockbuster cell-gene therapies: is Hong Kong becoming the epicenter of Asia's cell and gene therapy revolution? An ecosystem assessment.",
+    "type": "analysis",
+    "cover": "covers/art02.jpg"
+  },
+  {
+    "title": "三国有个人物,如果他出来创业,融资肯定没问题",
+    "date": "Feb 27, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504168&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3UZMkPTMBIN9NwYMXGdGK3QqH*syRcurcVgc2NY99RQGdz9IPCWJoAX*mnnX083GeJ9wRyKF-u*kbsvXJjcdblH&new=1",
+    "summary": "A Three Kingdoms character study through a VC lens: decoding leadership traits, strategic vision, and founder-market fit from ancient Chinese history.",
+    "type": "opinion",
+    "cover": "covers/art08.jpg"
+  },
+  {
+    "title": "实习生转正后,我给出的3个上岗任务(三)",
+    "date": "Feb 24, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3UmPjHT39Z4OHaEzPlBWwmartz6jnFrT6RvyxZYktAXqWnrHNaW*TH6XlaVtc8Yxf*A7igbyIrq7FKQtYaG0Pag&new=1",
+    "summary": "Part three of the intern onboarding series: the third task — sharpening your 'sword' in the VC industry through continuous learning and sector deep-dives.",
+    "type": "review",
+    "cover": "covers/art06.jpg"
+  },
+  {
+    "title": "找投资不用看风水,但发BP真的要算\"吉时\"",
+    "date": "Feb 24, 2026",
+    "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1787504166&ver=6922&signature=E93Hek2gZVwC1VJDI9GmnuHYst80H*cseVdidCm0J3WaeNpUh5i4hwx6adL2onhmAc1Z2T18Xhf9HM3rHsY-WjOP5HQDOFLmFvjWvMJw92dTDjfTNtPE5hK55S69gezt&new=1",
+    "summary": "Timing matters when sending pitch decks: practical advice on when and how to approach investors with your business plan for maximum attention and response.",
+    "type": "opinion",
+    "cover": "covers/art04.jpg"
   }
 ]

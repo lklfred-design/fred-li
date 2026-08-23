@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LinkedIn Video + Side Text PoC v2 — Fred Li Site</title>
+<style>
+  :root{
+    --navy-solid:#0C2340; --deep-navy:#081528; --on-dark:#EAF3F8;
+    --aqua:#2E7D8C; --aqua-light:#8FD0DC; --gold:#C9A227; --gold-bright:#E8C766;
+    --line:rgba(12,35,64,.14); --white:#fff; --gray:#6B7280;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:linear-gradient(170deg,var(--deep-navy),var(--navy-solid));
+    min-height:100vh;color:var(--on-dark);
+    display:flex;align-items:center;justify-content:center;
+    padding:32px 18px;
+  }
+  .poc{max-width:920px;width:100%}
+  .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--navy-solid);background:var(--gold-bright);padding:5px 12px;border-radius:999px;margin-bottom:14px}
+  h1{font-size:22px;margin-bottom:6px;color:#fff}
+  .sub{font-size:14px;color:var(--aqua-light);margin-bottom:24px;line-height:1.6}
+
+  /* ===== Side-by-side video + text card ===== */
+  .vid-card{
+    display:grid;
+    grid-template-columns: 1.15fr 1fr;   /* video slightly wider than text */
+    gap:0;
+    background:linear-gradient(160deg,var(--navy-solid),var(--deep-navy));
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 18px 50px rgba(0,0,0,.45);
+    border:1px solid rgba(143,208,220,.25);
+    border-left:4px solid var(--gold);
+  }
+
+  /* LEFT: iframe, cropped to video-only region (~370px tall) */
+  .vid-frame-wrap{
+    position:relative;
+    background:#000;
+    overflow:hidden;
+  }
+  .vid-frame-wrap iframe{
+    width:100%;
+    height:570px;            /* LinkedIn's full embed height */
+    border:0;display:block;
+    /* Crop the bottom (post text + engagement) by translating up & clipping */
+    transform:translateY(-30px) scale(1.08);
+    transform-origin:top center;
+  }
+  /* Subtle fade at bottom of video to mask any LinkedIn UI bleed */
+  .vid-frame-wrap::after{
+    content:"";position:absolute;left:0;right:0;bottom:0;height:42px;
+    background:linear-gradient(180deg,transparent 0%,rgba(8,21,40,.85) 70%,var(--deep-navy) 100%);
+    pointer-events:none;
+  }
+
+  /* RIGHT: custom text panel — site's own design */
+  .vid-text{
+    padding:32px 30px 28px;
+    display:flex;flex-direction:column;
+    justify-content:space-between;
+    gap:18px;
+  }
+  .vid-text .tag{
+    align-self:flex-start;
+    font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+    color:var(--navy-solid);background:var(--gold);
+    padding:5px 11px;border-radius:999px;
+  }
+  .vid-text h3{
+    font-size:19px;font-weight:700;color:#fff;
+    line-height:1.4;
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  .vid-text .en-body{
+    font-size:13.5px;line-height:1.65;color:var(--aqua-light);
+    font-style:italic;
+  }
+  .vid-text .zh-body{
+    font-size:14px;line-height:1.7;color:var(--on-dark);
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  .vid-text .pull{
+    border-left:2px solid var(--gold-bright);
+    padding:6px 0 6px 14px;
+    margin-top:4px;
+    font-size:14.5px;font-weight:600;color:var(--gold-bright);
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;
+    line-height:1.55;
+  }
+  .vid-text .meta{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-top:14px;
+    border-top:1px solid rgba(143,208,220,.18);
+    font-size:12px;color:var(--gray);
+  }
+  .vid-text .meta .eng{color:var(--gold-bright);font-weight:600}
+  .vid-text .meta a{color:var(--aqua-light);text-decoration:none;font-weight:600}
+  .vid-text .meta a:hover{color:var(--gold-bright)}
+
+  /* ===== Layout sanity check legend ===== */
+  .check{margin-top:22px;font-size:13px;color:var(--aqua-light);line-height:1.8}
+  .check strong{color:var(--gold-bright)}
+  .check li{margin-left:18px;margin-top:4px}
+
+  /* ===== Responsive: stack on mobile ===== */
+  @media (max-width:720px){
+    .vid-card{grid-template-columns:1fr}
+    .vid-frame-wrap iframe{height:480px;transform:translateY(-20px) scale(1.05)}
+    .vid-text{padding:24px 20px}
+    .vid-text h3{font-size:17px}
+  }
+</style>
+</head>
+<body>
+  <main class="poc">
+    <span class="badge">PoC v2 · 视频+侧边文字</span>
+    <h1>LinkedIn 视频 · 左视频 + 右文字（站内自有版式）</h1>
+    <p class="sub">iframe 只负责视频播放（裁掉 LinkedIn 默认的下方文字+互动栏），右侧文字用本站 navy/gold 设计语言自渲染</p>
+
+    <article class="vid-card">
+      <!-- LEFT: cropped LinkedIn video iframe -->
+      <div class="vid-frame-wrap">
+        <iframe
+          src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7494278130082164736"
+          height="570"
+          width="504"
+          frameborder="0"
+          allowfullscreen=""
+          title="Fred Li — HK needs farmer-type investors"
+          loading="lazy"></iframe>
+      </div>
+
+      <!-- RIGHT: site's own bilingual text panel -->
+      <div class="vid-text">
+        <span class="tag">Featured Video · 精选视频</span>
+        <h3>香港不缺钱，缺的是「农夫型」投资人</h3>
+
+        <p class="en-body">
+          Hong Kong is being flooded with GPs. Being part of the buzz and staying for the long run are two different things.
+        </p>
+
+        <p class="zh-body">
+          香港缺的不是钱，也不是更多来打卡的 GP，而是愿意更早进场、更长陪跑，陪科学家从实验室走到市场的「农夫型」投资人。真正的门槛是实在的：牌照、合规、返投、审批节奏，以及本地运营的日常。
+        </p>
+
+        <p class="pull">热闹是潮水，留下来才是岸。</p>
+
+        <div class="meta">
+          <span>Aug 15, 2026 · <span class="eng">12 reactions</span></span>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7494278130082164736/" target="_blank" rel="noopener">Watch on LinkedIn →</a>
+        </div>
+      </div>
+    </article>
+
+    <ul class="check">
+      <li><strong>验证点 1</strong> — 视频是否在站内播放（不跳转）</li>
+      <li><strong>验证点 2</strong> — 左侧 iframe 底部 LinkedIn 文字/按钮是否被裁干净（看不到残留）</li>
+      <li><strong>验证点 3</strong> — 右侧文字面板是否视觉协调（navy 底 + 金色 pull quote + 中文衬线感）</li>
+      <li><strong>验证点 4</strong> — 手机端（&lt;720px）是否自动堆叠为上下结构</li>
+      <li><strong>风险点</strong> — LinkedIn iframe 内部布局若变动，裁剪偏移需重调</li>
+    </ul>
+  </main>
+</body>
+</html>

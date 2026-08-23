@@ -30,6 +30,7 @@
 - Pull --rebase initially failed (leftover unstaged .workbuddy/memory/2026-07-27.md from prior run); that file was committed together in this run.
 - Committed and pushed: `b1430ae` "Weekly content update [Aug 1, 2026]". Remote now 15 WeChat articles, top = 香港植物药的未来契机(下).
 - NOTE: Sogou src=11 intermediate URLs may expire; consider re-resolving to __biz= direct URLs later.
+- AI/GEO: enhanced the automation prompt itself (step 5) so GEO refresh is now a permanent weekly step — regenerates llms.txt with top 5 WeChat + top 3 LinkedIn, refreshes sitemap lastmod, updates index.html JSON-LD (dateModified, sameAs). Executed the GEO refresh this run: rewrote llms.txt (Latest writing + Last updated), sitemap lastmod → 2026-08-01, index.html JSON-LD (dateModified x2, added WeChat 公众号 to sameAs, added university-funds FAQ Q&A). Committed in `6ab5f9b`.
 
 ## 2026-07-06
 - Searched LinkedIn for fredkli recent activity; no new posts found after Jun 29, 2026 (LinkedIn login wall limits visibility).

@@ -1,11 +1,20 @@
 [
   {
+    "tag": "Speaking",
+    "text": "HKUST-SINO One Million Dollar Entrepreneurship Competition 2026 — pitching workshop on campus. Helping university teams sharpen their delivery, Q&A and judge engagement.",
+    "date": "Jul 28, 2026",
+    "likes": 12,
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7487424297670496256/",
+    "feature": true,
+    "cover": "photos/hkust-redbird.jpg"
+  },
+  {
     "tag": "Portfolio",
     "text": "Another HKU deal — backing Archon Robotics. Supporting university spin-offs as they scale.",
     "date": "Jun 29, 2026",
     "likes": 7,
     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7477287969377177600/",
-    "feature": true,
+    "feature": false,
     "cover": "photos/hku-fund-launch.jpg"
   },
   {
