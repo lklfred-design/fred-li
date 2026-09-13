@@ -1,11 +1,47 @@
 [
   {
+    "tag": "Career",
+    "text": "3 tasks I give #interns after they get converted to full-time at our #VC firm — Episode 2 of the 野路子 video series. Communication, execution, and breakthrough — the abilities that turn 'competent' into 'irreplaceable'.",
+    "date": "Sep 11, 2026",
+    "likes": 54,
+    "url": "https://www.linkedin.com/in/fredkli/recent-activity/",
+    "feature": true,
+    "cover": "li-covers/li5.jpg"
+  },
+  {
+    "tag": "AI",
+    "text": "Is there actually an AI bubble? Reflections from a Hong Kong deep-tech X-Day session — pulling together the data I have been tracking, plus Wall Street analyst blogs. Hype amplifies emotion. Data anchors judgment.",
+    "date": "Sep 10, 2026",
+    "likes": 17,
+    "url": "https://www.linkedin.com/in/fredkli/recent-activity/",
+    "feature": false,
+    "cover": "li-covers/li3.jpg"
+  },
+  {
+    "tag": "Career",
+    "text": "Another 野路子 — Episode 3. Practical notes on building a network that actually works: events, meeting people, and being the one others want to see again. Plus Gobi Partners' autumn/winter internship programme in the Greater Bay Area.",
+    "date": "Sep 08, 2026",
+    "likes": 35,
+    "url": "https://www.linkedin.com/in/fredkli/recent-activity/",
+    "feature": false,
+    "cover": "li-covers/li1.jpg"
+  },
+  {
+    "tag": "Deep Tech",
+    "text": "Industry-Academia-Research-Investment Series, Episode 1: How Much Do Universities Shape a Nation's Innovation. A first-hand, frontline look at the startup and investment ecosystem Hong Kong's universities have produced — drawn from dense deal experience, not theory.",
+    "date": "Aug 31, 2026",
+    "likes": 39,
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7497444820764774400/",
+    "feature": false,
+    "cover": "photos/hku-lecture.jpg"
+  },
+  {
     "tag": "Speaking",
     "text": "HKUST-SINO One Million Dollar Entrepreneurship Competition 2026 — pitching workshop on campus. Helping university teams sharpen their delivery, Q&A and judge engagement.",
     "date": "Jul 28, 2026",
     "likes": 12,
     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7487424297670496256/",
-    "feature": true,
+    "feature": false,
     "cover": "photos/hkust-redbird.jpg"
   },
   {

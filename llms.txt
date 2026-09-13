@@ -1,6 +1,6 @@
 # Fred Li (李冠乐) · 李佛创投笔记
 
-> Last updated: Sep 07, 2026
+> Last updated: Sep 14, 2026
 
 > Personal website of Fred Li (李冠乐, Li Koon Lok), Managing Director & Head of University Ventures at Gobi Partners, based in Hong Kong. He invests in university spin-offs, deep tech, healthcare & biotech, AI & robotics, and greentech across Hong Kong and the Greater Bay Area, and writes the Chinese-language WeChat blog 李佛创投笔记 (Li Fo Venture Notes).
 
@@ -50,16 +50,16 @@
 - RTHK 香港電台 (Jun 2025): 《一桶金》投資月論壇 AI panel — https://news.rthk.hk/rthk/ch/news-programmes/this-episode.htm?cmsid=100&episode_id=1028973
 - DealStreetAsia (Dec 2023): HK's universities to play a more active role in backing startups, says Fred Li — https://www.dealstreetasia.com/stories/hk-universities-to-back-startups-374586
 
-## Latest writing / 近期文章 (updated Sep 07, 2026)
+## Latest writing / 近期文章 (updated Sep 14, 2026)
 
 WeChat (李佛创投笔记):
+- 如何看懂投资人的真实需求 — Sep 10, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjT9sgLWDQKtArSmAYsn78N0-U-cYNT5KdENJdqtMpnR6leZK4c0kUpd0v1mNqKhd3tCyK4fepzgl9wUz7T8mCrf&new=1
+- 西安与香港的量子纠缠:香港科学园首场"共创共投"峰会亲历记 — Sep 09, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS-U3vLmM-br5Qfbes3TTBcmdk3e9RAACOlqXa8Fplpd9CdRgzaOjMl82CH-XZJ-s_eauSZ7Y6Y7zabW0cXOteP1rGrom8sgWb-YvqhtrXRlrpqmVZSBl5ZY8ueTcscLmSu3kmAzIa15UFoefARP9K4QFqriW01-CLHz0Vlmiv5Xtbk_y6-4l5z7g_R1ddELpNvXiiU-6SPrpwZPI3oFuA2ItPujwwRB2Pw..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=1E8BEC7AC5E523E49294CAF1A284846192E1ECAF6AA6D58E
+- 《长线制胜》:孵出红杉的,是一家不追风口的公募巨头 — Sep 07, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS-U3vLmM-br5JQWhDVvFDJGdk3e9RAACOlqXa8Fplpd9CdRgzaOjMl82CH-XZJ-s_eauSZ7Y6Y7zabW0cXOteP1rGrom8sgWb1NsOHDqXO-fW-Ba5g-wKG4MZrJvTTwtvqVhGUkqg4UXzrcMkGiL9Ftwnq5QcxwYLDLg3tSW6UrezZuWtB2f4RCbxwQtYwh4QTtWY2ApuY42jMiIM-v5y7xj3x9Nw6p-Fg..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=1E8BF42C1736F13440461A2070673018410252E36AA6D58F
+- 2026年VC暑期班,初代同事合影集 — Sep 05, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS-U3vLmM-br5JQWhDVvFDJGdk3e9RAACOlqXa8Fplpd9CdRgzaOjMl82CH-XZJ-s_eauSZ7Y6Y7zabW0cXOteP1rGrom8sgWb67FWPJAON86OM6pdfYFmP2ieP0vvu5B70iWXmfmxvABW-tRbM0YVAqv4ccrpUKXdtNJ3j2W6OgRH9GSR8_m7_AMcfISZnq6iHjlw0HCaMVofcJ-qs50yboGX_iHL9MadA..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=1E8BF42C1736F13440461A2070673018410252E36AA6D58F
 - 何谓「渎则不告」 — Sep 02, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjSyepmXc2lSAFcBlEDzqUwWr7hYCYs8TupKgkPixp5s1FxdThVRlhpdRRl9I9TqSU999ihKxZHL6mP2EMVc3bcQ&new=1
-- 开源我们做大学创投的秘诀 — Aug 30, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjRDigJhSyhmCpI4-VkPwR8VU26bBOGMqzo-LvTp9UuN-auYJrqhSXz85BQO6lfEjByKJ6JF3z63GJ9t4U45T7CF&new=1
-- 《创投死亡学》 — Aug 28, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjSMH0jy21F6c6eGFDFAKyVbRiCJcJYwxbf8RqQKRDcIiEVWIdyQ3gAimYEwiX*ZIX3Y0Nzv03LZ1NmgneOl-vXx&new=1
-- 为啥好好一个投资人,要背着个帆布袋到处走? — Aug 26, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713841&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjSMyHu3bZjc4rZodTZlSvDpFPI0-kj-gm41KZXRjzLvZfOiw6OvPp-XkJXUCbZ-R6lP0onRCYPAjNG79n85v4rQ&new=1
-- 关于AIDD:为什么我越来越不相信「模型越大,药就做得越好」 — Aug 25, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713841&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjT9sgLWDQKtArSmAYsn78N0-U-cYNT5KdENJdqtMpnR6leZK4c0kUpd0v1mNqKhd3tCyK4fepzgl9wUz7T8mCrf&new=1
 
 LinkedIn:
-- HKUST-SINO One Million Dollar Entrepreneurship Competition 2026 — pitching workshop on campus. Helping university teams sharpen their delivery, Q&A and judge engagement. — Jul 28, 2026 — https://www.linkedin.com/feed/update/urn:li:activity:7487424297670496256/
-- Another HKU deal — backing Archon Robotics. Supporting university spin-offs as they scale. — Jun 29, 2026 — https://www.linkedin.com/feed/update/urn:li:activity:7477287969377177600/
-- At the FemTech & Women's Health Innovation Conference. Thanks for the invitation — women's health innovation is a space worth backing. — Jun 24, 2026 — https://www.linkedin.com/feed/update/urn:li:activity:7475428706052820992/
+- 3 tasks I give #interns after they get converted to full-time at our #VC firm — Episode 2 of the 野路子 video series. Communication, execution, and breakthrough — the abilities that turn 'competent' into 'irreplaceable'. — Sep 11, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
+- Is there actually an AI bubble? Reflections from a Hong Kong deep-tech X-Day session — pulling together the data I have been tracking, plus Wall Street analyst blogs. Hype amplifies emotion. Data anchors judgment. — Sep 10, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
+- Another 野路子 — Episode 3. Practical notes on building a network that actually works: events, meeting people, and being the one others want to see again. Plus Gobi Partners' autumn/winter internship programme in the Greater Bay Area. — Sep 08, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
