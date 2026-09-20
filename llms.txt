@@ -1,6 +1,6 @@
 # Fred Li (李冠乐) · 李佛创投笔记
 
-> Last updated: Sep 14, 2026
+> Last updated: Sep 21, 2026
 
 > Personal website of Fred Li (李冠乐, Li Koon Lok), Managing Director & Head of University Ventures at Gobi Partners, based in Hong Kong. He invests in university spin-offs, deep tech, healthcare & biotech, AI & robotics, and greentech across Hong Kong and the Greater Bay Area, and writes the Chinese-language WeChat blog 李佛创投笔记 (Li Fo Venture Notes).
 
@@ -50,14 +50,14 @@
 - RTHK 香港電台 (Jun 2025): 《一桶金》投資月論壇 AI panel — https://news.rthk.hk/rthk/ch/news-programmes/this-episode.htm?cmsid=100&episode_id=1028973
 - DealStreetAsia (Dec 2023): HK's universities to play a more active role in backing startups, says Fred Li — https://www.dealstreetasia.com/stories/hk-universities-to-back-startups-374586
 
-## Latest writing / 近期文章 (updated Sep 14, 2026)
+## Latest writing / 近期文章 (updated Sep 21, 2026)
 
 WeChat (李佛创投笔记):
+- 香港出了第一份五年规划 — Sep 20, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1789924630&ver=6978&signature=Dfosay*dS7M-PJhYVjhcmHOJn4x8RGKSHI*U3UxNySqVdnlya8R8TCu3L*CnNmXrNHy*1Om8adfxQzc4Oj*dFcZ2FOJ026ozatp-BDlb7Xr1l7flknU9LKIYHQQDcOz1&new=1
+- 创投行记|一群人因为文字,留在了西安(送中秋福利) — Sep 19, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS1EhLTDWJRkHiOSGSqYHdPqtsAKof5hGU1qXa8Fplpd95iO1N3XoNzwoMRy_0y36EiXgUsAb0I93Vm-xeLnTNqbwdDVbG44JTcDEXyKAvqUgEEaiU0yYnOh0hhFQuwtEpKGw1pmumiYXjYa2L0veHctHe-9BSUlONhgSkCiDh4qljnCvUbqpWG2dHJFcCNkotN6rg-UUZ7XXdbKE8poIVp06Ebq8fk9diw..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=546D51F51988A23F484113AA04A0350748A78A586AB01507
+- 听完郭毅可院士分享,我看到了香港发力AI的格局 — Sep 16, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS1EhLTDWJRkHtiZRL0QumsitsAKof5hGU1qXa8Fplpd95iO1N3XoNzwoMRy_0y36EiXgUsAb0I93Vm-xeLnTNqbwdDVbG44JTX0tSRFrcaEfisEU5t_Eb33kAWXSgIPQOOFgKGrxslXKD5ro6kWDxxjs2APXtBc9L5uudtYsAjq8qyuTxJOwMMP4NIowFDu7zfNIRP6isC-kCBdzsYlt1bKq3X8EKMKOIA..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=546D5CDA58C6ED71080F53E544F17BE00924D4F06AB01509
+- 创投求贤令 • 坐标大湾区 — Sep 15, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS1EhLTDWJRkHiOSGSqYHdPqtsAKof5hGU1qXa8Fplpd95iO1N3XoNzwoMRy_0y36EiXgUsAb0I93Vm-xeLnTNqbwdDVbG44JTehD3MXNT6OrrVL5NR77pWY2yG0VmZqCKdxgXTSV6V_CbJiC4gXUHty018IjF1PEKAUSYBNDBXmPPAisupTaohw0MQgmhKgyEdfxB_tEMvsQfLrq7xj925wCn9lOoZLP2Q..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=546D51F51988A23F484113AA04A0350748A78A586AB01507
 - 如何看懂投资人的真实需求 — Sep 10, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjT9sgLWDQKtArSmAYsn78N0-U-cYNT5KdENJdqtMpnR6leZK4c0kUpd0v1mNqKhd3tCyK4fepzgl9wUz7T8mCrf&new=1
-- 西安与香港的量子纠缠:香港科学园首场"共创共投"峰会亲历记 — Sep 09, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS-U3vLmM-br5Qfbes3TTBcmdk3e9RAACOlqXa8Fplpd9CdRgzaOjMl82CH-XZJ-s_eauSZ7Y6Y7zabW0cXOteP1rGrom8sgWb-YvqhtrXRlrpqmVZSBl5ZY8ueTcscLmSu3kmAzIa15UFoefARP9K4QFqriW01-CLHz0Vlmiv5Xtbk_y6-4l5z7g_R1ddELpNvXiiU-6SPrpwZPI3oFuA2ItPujwwRB2Pw..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=1E8BEC7AC5E523E49294CAF1A284846192E1ECAF6AA6D58E
-- 《长线制胜》:孵出红杉的,是一家不追风口的公募巨头 — Sep 07, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS-U3vLmM-br5JQWhDVvFDJGdk3e9RAACOlqXa8Fplpd9CdRgzaOjMl82CH-XZJ-s_eauSZ7Y6Y7zabW0cXOteP1rGrom8sgWb1NsOHDqXO-fW-Ba5g-wKG4MZrJvTTwtvqVhGUkqg4UXzrcMkGiL9Ftwnq5QcxwYLDLg3tSW6UrezZuWtB2f4RCbxwQtYwh4QTtWY2ApuY42jMiIM-v5y7xj3x9Nw6p-Fg..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=1E8BF42C1736F13440461A2070673018410252E36AA6D58F
-- 2026年VC暑期班,初代同事合影集 — Sep 05, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS-U3vLmM-br5JQWhDVvFDJGdk3e9RAACOlqXa8Fplpd9CdRgzaOjMl82CH-XZJ-s_eauSZ7Y6Y7zabW0cXOteP1rGrom8sgWb67FWPJAON86OM6pdfYFmP2ieP0vvu5B70iWXmfmxvABW-tRbM0YVAqv4ccrpUKXdtNJ3j2W6OgRH9GSR8_m7_AMcfISZnq6iHjlw0HCaMVofcJ-qs50yboGX_iHL9MadA..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=1E8BF42C1736F13440461A2070673018410252E36AA6D58F
-- 何谓「渎则不告」 — Sep 02, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjSyepmXc2lSAFcBlEDzqUwWr7hYCYs8TupKgkPixp5s1FxdThVRlhpdRRl9I9TqSU999ihKxZHL6mP2EMVc3bcQ&new=1
 
 LinkedIn:
 - 3 tasks I give #interns after they get converted to full-time at our #VC firm — Episode 2 of the 野路子 video series. Communication, execution, and breakthrough — the abilities that turn 'competent' into 'irreplaceable'. — Sep 11, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
