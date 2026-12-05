@@ -463,14 +463,36 @@
     </article>
   </section>
 
-<!-- WECHAT ARTICLES — 精选文章 (latest first, verified permanent links) -->
+<!-- 李佛创投笔记 — fund highlights, signature essays, full 190-article archive -->
   <section class="section" id="popular">
     <div class="section-head reveal">
-      <span class="kicker">— 精选文章 —</span>
-      <h2>Latest on 李佛创投笔记</h2>
-      <p class="section-sub">Selected deep-dive articles from the WeChat blog, newest first.</p>
+      <span class="kicker">— Li Fo Venture Notes —</span>
+      <h2>University funds &amp; the archive</h2>
+      <p class="section-sub">The HKU, HKUST and HKBU funds, a few signature essays, then all 190 pieces of 李佛创投笔记 from February to November 2026.</p>
     </div>
-    <div class="articles-grid reveal" id="popularArticles"></div>
+
+    <h3 class="notes-block-label" id="notesFundsLabel">University funds</h3>
+    <div class="fund-grid reveal" id="fundGrid"></div>
+
+    <h3 class="notes-block-label" id="notesSigLabel">Signature essays</h3>
+    <div class="sig-grid reveal" id="sigGrid"></div>
+
+    <div class="archive-panel" id="notesArchive">
+      <div class="archive-toolbar">
+        <div>
+          <h3 id="notesArchiveTitle">Full archive</h3>
+          <p class="archive-lead" id="notesArchiveLead">All 190 articles are listed here, including the ones featured above. Five entries have no link yet — the catalogue marks them 链接待补.</p>
+        </div>
+        <label class="notes-search-label">
+          <span class="visually-hidden" id="notesSearchLabel">Search article titles</span>
+          <input id="notesSearch" type="search" placeholder="Search titles" autocomplete="off" enterkeyhint="search" />
+        </label>
+      </div>
+      <div class="series-filters" id="seriesFilters" role="group" aria-labelledby="notesArchiveTitle"></div>
+      <p class="notes-count" id="notesCount" aria-live="polite"></p>
+      <div id="archiveList"></div>
+    </div>
+
     <div class="wall-cta">
       <a class="btn btn-ghost" href="https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzcxMDExNTI4OQ==&scene=124#wechat_redirect" target="_blank" rel="noopener">Browse all on WeChat →</a>
     </div>
@@ -805,7 +827,7 @@
       <a href="https://www.gobi.vc" target="_blank" rel="noopener">Gobi Partners</a>
       <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <p class="footer-copy">&copy; <span id="year"></span> Fred Li. All rights reserved. · Last updated: Sep 07, 2026</p>
+    <p class="footer-copy">&copy; <span id="year"></span> Fred Li. All rights reserved. · Last updated: Dec 05, 2026</p>
   </div>
 </footer>
 
@@ -844,42 +866,247 @@
     })
     .catch(function () { /* silent fail */ });
 
-  // WeChat articles — render popular from wechat-articles.json
-  fetch('wechat-articles.json')
-    .then(function (r) { return r.json(); })
-    .then(function (articles) {
-      // Articles — sort by date desc (latest first)
-      var popGrid = document.getElementById('popularArticles');
-      if (popGrid && articles.length) {
-        var sorted = articles.slice().sort(function (a, b) { return new Date(b.date) - new Date(a.date); });
-        var top6 = sorted.slice(0, 9);
-        top6.forEach(function (a, i) {
-          var card = document.createElement('a');
-          card.className = 'article-card popular-card reveal-item';
-          card.href = a.url;
-          card.target = '_blank';
-          card.rel = 'noopener';
-          var typeLabel = { interview: '\u4e13\u8bbf', opinion: '\u89c2\u70b9', report: '\u62a5\u544a', analysis: '\u6df1\u5ea6', review: '\u590d\u76d8' };
-          if (a.cover) {
-            card.innerHTML = '<span class="card-cover" style="background-image:url(\'' + a.cover + '\')" aria-hidden="true"></span><span class="card-cover-veil" aria-hidden="true"></span>';
-          }
-          card.innerHTML += '<div class="popular-header">'
-            + '<span class="article-date">' + a.date + '</span>'
-            + '</div>'
-            + '<span class="article-title">' + a.title + '</span>'
-            + '<span class="article-summary">' + a.summary + '</span>'
-            + '<span class="article-type-badge">' + (typeLabel[a.type] || '') + '</span>';
-          popGrid.appendChild(card);
-        });
-        if (window._revealObserver) {
-          popGrid.querySelectorAll('.reveal-item').forEach(function (el) {
-            el.classList.add('reveal-hidden');
-            window._revealObserver.observe(el);
-          });
+  // 李佛创投笔记 — highlights + full archive from lifo-notes.json
+  (function () {
+    var state = { data: null, lang: 'en', series: '', q: '' };
+    var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var COPY = {
+      en: {
+        lead: 'Lead essay',
+        featured: 'Featured',
+        pending: 'Link to come',
+        all: 'All',
+        empty: 'No articles match that search.',
+        emptyIn: 'Nothing in this series matches that search.',
+        placeholder: 'Search titles',
+        countAll: function (n) { return n + (n === 1 ? ' article' : ' articles'); },
+        countSeries: function (n, name) { return n + ' in ' + name; },
+        countSearch: function (n, name) {
+          var base = n === 1 ? '1 match' : n + ' matches';
+          return name ? base + ' in ' + name : base;
+        }
+      },
+      zh: {
+        lead: '主文',
+        featured: '精选',
+        pending: '链接待补',
+        all: '全部',
+        empty: '没有符合的文章。',
+        emptyIn: '这个合集里没有符合的文章。',
+        placeholder: '搜索标题',
+        countAll: function (n) { return n + ' 篇'; },
+        countSeries: function (n, name) { return name + ' · ' + n + ' 篇'; },
+        countSearch: function (n, name) {
+          return name ? (name + ' · ' + n + ' 篇匹配') : (n + ' 篇匹配');
         }
       }
-    })
-    .catch(function () { /* silent fail */ });
+    };
+
+    function t() { return COPY[state.lang] || COPY.en; }
+    function esc(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+    function seriesById(id) {
+      var list = state.data.series;
+      for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+      return null;
+    }
+    function seriesName(id, full) {
+      var s = seriesById(id);
+      if (!s) return '';
+      if (state.lang === 'zh') return full ? s.zh : s.shortZh;
+      return full ? s.en : s.shortEn;
+    }
+    function formatDate(iso) {
+      if (!iso) return '';
+      var p = iso.split('-');
+      if (p.length !== 3) return iso;
+      if (state.lang === 'zh') return p[0] + '年' + Number(p[1]) + '月' + Number(p[2]) + '日';
+      return Number(p[2]) + ' ' + MONTHS[Number(p[1]) - 1] + ' ' + p[0];
+    }
+    function linkAttrs(url) {
+      return 'href="' + esc(url) + '" target="_blank" rel="noopener"';
+    }
+
+    function renderHighlights() {
+      var fundGrid = document.getElementById('fundGrid');
+      var sigGrid = document.getElementById('sigGrid');
+      if (!fundGrid || !sigGrid) return;
+      var html = '';
+      state.data.highlights.funds.forEach(function (fund) {
+        var lead = null;
+        var rest = [];
+        fund.pieces.forEach(function (p) {
+          if (p.lead && !lead) lead = p;
+          else rest.push(p);
+        });
+        html += '<article class="fund-card" data-fund="' + esc(fund.id) + '">';
+        html += '<header class="fund-head">';
+        html += '<p class="fund-code">' + esc(fund.code) + '</p>';
+        html += '<p class="fund-name" translate="no">' + esc(fund.nameZh) + '</p>';
+        html += '<p class="fund-name-en">' + esc(fund.nameEn) + '</p>';
+        html += '</header><div class="fund-body">';
+        if (lead) {
+          html += '<a class="fund-lead" ' + linkAttrs(lead.url) + '>';
+          html += '<span class="fund-kicker">' + esc(t().lead) + '</span>';
+          html += '<span class="fund-lead-title" translate="no">' + esc(lead.title) + '</span>';
+          html += '<time datetime="' + esc(lead.date) + '">' + esc(formatDate(lead.date)) + '</time>';
+          html += '</a>';
+        }
+        html += '<ul class="fund-related">';
+        rest.forEach(function (p) {
+          var source = p.external ? (state.lang === 'zh' ? p.sourceZh : p.sourceEn) : '';
+          html += '<li><a ' + linkAttrs(p.url) + '><span class="fund-rel-meta">';
+          if (p.date) html += '<time datetime="' + esc(p.date) + '">' + esc(p.date) + '</time>';
+          else if (source) html += '<span class="fund-source">' + esc(source) + '</span>';
+          html += '</span><span class="fund-rel-title" translate="no">' + esc(p.title);
+          if (p.date && source) html += ' <span class="fund-source">' + esc(source) + '</span>';
+          html += '</span></a></li>';
+        });
+        html += '</ul></div></article>';
+      });
+      fundGrid.innerHTML = html;
+      html = '';
+      state.data.highlights.signature.forEach(function (p) {
+        var label = state.lang === 'zh' ? p.labelZh : p.labelEn;
+        html += '<a class="sig-card" ' + linkAttrs(p.url) + '>';
+        html += '<span class="sig-label">' + esc(label) + '</span>';
+        html += '<span class="sig-title" translate="no">' + esc(p.title) + '</span>';
+        html += '<span class="sig-meta"><time datetime="' + esc(p.date) + '">' + esc(formatDate(p.date)) + '</time>';
+        html += '<span class="sig-series">' + esc(seriesName(p.series, true)) + '</span></span>';
+        html += '</a>';
+      });
+      sigGrid.innerHTML = html;
+    }
+
+    function filteredArticles() {
+      var q = state.q.trim().toLowerCase();
+      return state.data.articles.filter(function (a) {
+        if (state.series && a.series !== state.series) return false;
+        if (q && a.title.toLowerCase().indexOf(q) === -1) return false;
+        return true;
+      });
+    }
+
+    function renderFilters() {
+      var host = document.getElementById('seriesFilters');
+      if (!host) return;
+      var counts = { '': state.data.articles.length };
+      state.data.series.forEach(function (s) { counts[s.id] = 0; });
+      state.data.articles.forEach(function (a) { counts[a.series] = (counts[a.series] || 0) + 1; });
+      var html = '<button type="button" class="series-chip" data-series="">' + esc(t().all) + '<span class="chip-n">' + counts[''] + '</span></button>';
+      state.data.series.forEach(function (s) {
+        var name = state.lang === 'zh' ? s.shortZh : s.shortEn;
+        html += '<button type="button" class="series-chip" data-series="' + esc(s.id) + '">' + esc(name) + '<span class="chip-n">' + counts[s.id] + '</span></button>';
+      });
+      host.innerHTML = html;
+      host.setAttribute('aria-label', state.lang === 'zh' ? '按合集筛选' : 'Filter by series');
+      updateFilterState();
+    }
+
+    function updateFilterState() {
+      document.querySelectorAll('#seriesFilters [data-series]').forEach(function (btn) {
+        var on = btn.getAttribute('data-series') === state.series;
+        btn.classList.toggle('is-active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    function rowHtml(a, showSeries) {
+      var flag = a.featured ? '<span class="archive-flag">' + esc(t().featured) + '</span>' : '';
+      var end = '';
+      if (!a.url) end += '<span class="archive-pending">' + esc(t().pending) + '</span>';
+      if (showSeries) end += '<span class="archive-series">' + esc(seriesName(a.series, false)) + '</span>';
+      var inner = '<time datetime="' + esc(a.date) + '">' + esc(a.date) + '</time>'
+        + '<span class="archive-title" translate="no">' + esc(a.title) + flag + '</span>'
+        + (end ? '<span class="archive-end">' + end + '</span>' : '');
+      var cls = 'archive-row' + (a.featured ? ' is-featured' : '') + (!a.url ? ' is-pending' : '');
+      if (!a.url) return '<div class="' + cls + '">' + inner + '</div>';
+      return '<a class="' + cls + '" ' + linkAttrs(a.url) + '>' + inner + '</a>';
+    }
+
+    function renderList() {
+      var list = document.getElementById('archiveList');
+      var countEl = document.getElementById('notesCount');
+      if (!list) return;
+      var rows = filteredArticles().slice().sort(function (a, b) {
+        if (a.date === b.date) return a.title < b.title ? 1 : -1;
+        return a.date < b.date ? 1 : -1;
+      });
+      var q = state.q.trim();
+      var seriesLabel = state.series ? seriesName(state.series, true) : '';
+      if (countEl) {
+        countEl.textContent = q ? t().countSearch(rows.length, seriesLabel) : (state.series ? t().countSeries(rows.length, seriesLabel) : t().countAll(rows.length));
+      }
+      if (!rows.length) {
+        list.innerHTML = '<p class="archive-empty">' + esc(state.series ? t().emptyIn : t().empty) + '</p>';
+        return;
+      }
+      if (q) {
+        list.innerHTML = '<div class="archive-rows">' + rows.map(function (a) { return rowHtml(a, true); }).join('') + '</div>';
+        return;
+      }
+      var html = '';
+      var groups = state.series ? state.data.series.filter(function (s) { return s.id === state.series; }) : state.data.series;
+      groups.forEach(function (s) {
+        var items = rows.filter(function (a) { return a.series === s.id; });
+        if (!items.length) return;
+        var blurb = state.lang === 'zh' ? s.blurbZh : s.blurbEn;
+        var name = state.lang === 'zh' ? s.zh : s.en;
+        html += '<section class="series-group">';
+        html += '<h4 class="series-group-title"><span>' + esc(name) + '</span><span class="series-count">' + items.length + '</span></h4>';
+        html += '<p class="series-blurb">' + esc(blurb) + '</p>';
+        html += '<div class="archive-rows">' + items.map(function (a) { return rowHtml(a, false); }).join('') + '</div>';
+        html += '</section>';
+      });
+      list.innerHTML = html;
+    }
+
+    function render() {
+      if (!state.data) return;
+      var input = document.getElementById('notesSearch');
+      if (input) input.placeholder = t().placeholder;
+      renderHighlights();
+      renderFilters();
+      renderList();
+    }
+
+    document.addEventListener('fl-lang', function (e) {
+      state.lang = e.detail === 'zh' ? 'zh' : 'en';
+      render();
+    });
+
+    var search = document.getElementById('notesSearch');
+    if (search) {
+      search.addEventListener('input', function () {
+        state.q = search.value;
+        renderList();
+      });
+    }
+    var filters = document.getElementById('seriesFilters');
+    if (filters) {
+      filters.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-series]');
+        if (!btn) return;
+        state.series = btn.getAttribute('data-series');
+        updateFilterState();
+        renderList();
+      });
+    }
+
+    fetch('lifo-notes.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        state.data = data;
+        state.lang = window.__flLang === 'zh' ? 'zh' : 'en';
+        render();
+      })
+      .catch(function () { /* silent fail */ });
+  })();
 
   // Mobile hamburger menu toggle
   var navToggle = document.getElementById('navToggle');

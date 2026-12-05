@@ -35,7 +35,7 @@
 
 ## Site sections
 
-- Home: https://lklfred-design.github.io/fred-li/ — profile, investment focus, latest LinkedIn posts, WeChat deep-dive articles, press & media coverage, FAQ, contact
+- Home: https://lklfred-design.github.io/fred-li/ — profile, investment focus, latest LinkedIn posts, 李佛创投笔记 (fund highlights plus all 190 articles, February–November 2026, at #popular), press & media coverage, FAQ, contact
 - Sitemap: https://lklfred-design.github.io/fred-li/sitemap.xml
 
 ## Selected press coverage
@@ -55,6 +55,10 @@
 - RTHK 香港電台 (Jun 2025): 《一桶金》投資月論壇 AI panel — https://news.rthk.hk/rthk/ch/news-programmes/this-episode.htm?cmsid=100&episode_id=1028973
 - 中通社 China News Service (May 2025): 香港期望成为耐心资本的「深科技」试验场 — https://www.hkna.com/c/2025/0523/7496.shtml
 - DealStreetAsia (Dec 2023): HK's universities to play a more active role in backing startups, says Fred Li — https://www.dealstreetasia.com/stories/hk-universities-to-back-startups-374586
+
+## Writing / 李佛创投笔记
+
+The Writing section leads with the HKU, HKUST and HKBU fund pieces and three signature essays (the syndicated farmer-VC interview, the university-venture playbook, and the “why universities do VC” argument), then lists all 190 articles, filterable by series. Five catalogue entries are shown without a link because they are marked 链接待补. Catalogue compiled 5 December 2026.
 
 ## Latest writing / 近期文章 (updated Dec 5, 2026)
 
