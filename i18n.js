@@ -30,12 +30,11 @@
     { s: '.nav-links a[href="#highlights"], .nav-mobile a[href="#highlights"]', en: 'Highlights', zh: '里程碑' },
     { s: '.nav-links a[href="#press"], .nav-mobile a[href="#press"]', en: 'Press', zh: '媒体报道' },
     { s: '.nav-mobile a[href="#connect"]', en: 'Connect', zh: '关注' },
-    { s: '.nav-btn-li span', en: 'LinkedIn', zh: '领英' },
     { s: '.nav-btn-wc span', en: 'WeChat', zh: '微信' },
 
     /* Hero */
     { s: '.eyebrow-loc', en: 'Greater Bay Area · 大湾区', zh: '大湾区 · Greater Bay Area' },
-    { s: '.hero-text h1', en: 'Fred Li', zh: '李冠乐 Fred Li' },
+    { s: '.hero-text h1', en: 'Fred Li', zh: '李冠乐 <span class="name-en">Fred Li</span>' },
     { s: '.hero-role', en: 'Managing Director &amp; Head of University Ventures · <a href="https://www.gobi.vc" target="_blank" rel="noopener">Gobi Partners</a>', zh: '董事总经理 · 大学创投负责人 · <a href="https://www.gobi.vc" target="_blank" rel="noopener">戈壁创投 Gobi Partners</a>' },
     { s: '.hero-lede', en: 'Turning breakthrough university research into scalable ventures — investing, teaching and building the deep-tech and Life Sciences ecosystem across Hong Kong and the Greater Bay Area.', zh: '专注把突破性的大学科研成果转化为可规模化的公司——在香港与大湾区投资、授课，并构建深科技与生命科学创业生态。' },
     { s: '.hero-tags li:nth-of-type(1)', en: 'Deep Tech', zh: '深科技' },
@@ -44,8 +43,6 @@
     { s: '.hero-tags li:nth-of-type(4)', en: 'Greater Bay Area', zh: '大湾区' },
     { s: '.hero-tags li:nth-of-type(5)', en: 'Venture Education', zh: '创投教育' },
     { s: '.hero-cta .btn', en: 'LinkedIn', zh: '领英' },
-    { s: '.avatar-name', en: 'Fred Li', zh: '李冠乐' },
-    { s: '.avatar-sub', en: 'Investor · Educator · Ecosystem Builder', zh: '投资人 · 教育者 · 生态建设者' },
 
     /* About */
     { s: '#about .kicker', en: '— About —', zh: '— 关于 —' },
