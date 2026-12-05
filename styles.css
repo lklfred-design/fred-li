@@ -758,4 +758,97 @@ html:not([data-theme="light"]) .ripple-wave{
   .card:hover::after,.post-card:hover::after,.article-card:hover::after,.press-item a:hover::after{animation:none}
   .ripple-wave{animation:none;opacity:0}
   .btn:active,.nav-btn:active,.lang-toggle:active,.theme-toggle:active,.car-btn:active,.car-dot:active{transform:none!important}
+  .fund-card:hover,.sig-card:hover{transform:none}
+}
+
+/* ── 李佛创投笔记: fund highlights, signature essays, full archive ── */
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#popular{scroll-margin-top:84px}
+#popular .section-head{margin-bottom:28px}
+.notes-block-label{margin:0 0 16px;font-family:var(--en);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--aqua)}
+#notesSigLabel{margin-top:42px}
+.fund-grid,.sig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.fund-card,.sig-card{position:relative;background:var(--white);transition:transform .38s cubic-bezier(.21,.86,.36,1.18),box-shadow .38s ease,border-color .3s ease}
+.fund-card{display:flex;flex-direction:column;min-height:100%;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:16px;overflow:hidden}
+.fund-card:hover{transform:translateY(-6px);border-color:var(--aqua);border-top-color:var(--gold);box-shadow:0 0 0 1px rgba(72,169,197,.28),0 16px 36px rgba(12,35,64,.14)}
+.fund-head{background:var(--navy-solid);padding:20px 22px 18px}
+.fund-code{font-family:var(--en);font-size:12px;font-weight:800;letter-spacing:.22em;color:var(--gold-bright)}
+.fund-name{margin-top:6px;font-family:var(--cn);font-size:22px;font-weight:700;color:#fff;line-height:1.3}
+.fund-name-en{margin-top:3px;max-width:28ch;font-family:var(--en);font-size:12px;font-weight:600;line-height:1.45;color:var(--aqua-light)}
+.fund-body{display:flex;flex-direction:column;flex:1;padding:18px 20px 14px}
+.fund-lead{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-bottom:16px;text-decoration:none}
+.fund-kicker{font-family:var(--en);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#9A731A}
+html:not([data-theme="light"]) .fund-kicker{color:var(--gold-bright)}
+.fund-lead-title{font-family:var(--cn);font-size:20px;font-weight:700;line-height:1.4;color:var(--navy)}
+.fund-lead time{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--aqua)}
+.fund-lead:hover .fund-lead-title{color:var(--aqua)}
+.fund-related{list-style:none;margin-top:4px;padding-top:12px;border-top:1px solid var(--line);display:flex;flex-direction:column}
+.fund-related a{display:grid;grid-template-columns:6.5rem minmax(0,1fr);gap:2px 10px;align-items:baseline;padding:8px 0;text-decoration:none;border-radius:6px}
+.fund-rel-meta time{font-family:var(--en);font-size:11.5px;font-weight:700;letter-spacing:.03em;color:var(--aqua)}
+.fund-rel-title{font-family:var(--cn);font-size:14px;font-weight:600;line-height:1.45;color:var(--navy)}
+.fund-related a:hover .fund-rel-title{color:var(--aqua)}
+.fund-source{display:inline-block;font-family:var(--en);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--navy-solid);background:var(--gold);border-radius:999px;padding:2px 6px;vertical-align:1px}
+.fund-lead:focus-visible,.fund-related a:focus-visible,.sig-card:focus-visible,.archive-row:focus-visible,.series-chip:focus-visible,#notesSearch:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+.sig-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-height:100%;padding:22px 22px 18px;border-radius:14px;border:1px solid var(--line);border-left:4px solid var(--gold);text-decoration:none}
+.sig-card:hover{transform:translateY(-6px);border-color:var(--aqua);border-left-color:var(--gold);box-shadow:0 0 0 1px rgba(72,169,197,.28),0 16px 36px rgba(12,35,64,.14)}
+.sig-label{font-family:var(--en);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-solid);background:var(--gold);border-radius:999px;padding:4px 10px}
+.sig-title{font-family:var(--cn);font-size:17px;font-weight:700;line-height:1.45;color:var(--navy)}
+.sig-card:hover .sig-title{color:var(--aqua)}
+.sig-meta{margin-top:auto;display:flex;flex-direction:column;gap:3px;padding-top:8px}
+.sig-meta time{font-family:var(--en);font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--aqua)}
+.sig-series{font-family:var(--cn);font-size:12.5px;font-weight:600;color:var(--gray)}
+html:not([data-theme="light"]) .fund-card,
+html:not([data-theme="light"]) .sig-card{background:var(--glass);border-color:var(--glass-border);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);box-shadow:var(--glass-highlight),0 8px 32px rgba(0,0,0,.22)}
+html:not([data-theme="light"]) .fund-card:hover,
+html:not([data-theme="light"]) .sig-card:hover{box-shadow:0 0 0 1px rgba(72,169,197,.45),0 14px 36px rgba(0,0,0,.45)}
+[data-theme="light"] .fund-card,
+[data-theme="light"] .sig-card{background:rgba(255,255,255,.78);backdrop-filter:blur(12px) saturate(160%);-webkit-backdrop-filter:blur(12px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 8px 28px rgba(12,35,64,.06)}
+[data-theme="light"] .fund-card:hover,
+[data-theme="light"] .sig-card:hover{box-shadow:0 0 0 1px rgba(72,169,197,.28),0 16px 36px rgba(12,35,64,.12)}
+.archive-panel{margin-top:56px}
+.archive-toolbar{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 28px;flex-wrap:wrap;padding-bottom:16px;border-bottom:3px solid var(--gold)}
+.archive-toolbar h3{color:var(--navy);font-size:clamp(22px,2.4vw,28px);font-weight:800;letter-spacing:-.3px;line-height:1.2}
+.archive-lead{margin-top:8px;max-width:64ch;font-size:14.5px;line-height:1.6;color:var(--charcoal)}
+.notes-search-label{flex:0 0 auto}
+#notesSearch{width:min(100%,260px);font-family:var(--en);font-size:14px;color:var(--ink);background:var(--off);border:1px solid var(--line);border-radius:999px;padding:10px 16px;-webkit-appearance:none;appearance:none}
+#notesSearch::placeholder{color:var(--gray)}
+html:not([data-theme="light"]) #notesSearch{background:rgba(5,14,29,.72);color:var(--ink);border-color:rgba(143,184,214,.4)}
+.series-filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.series-chip{font-family:"Plus Jakarta Sans","Noto Sans SC",sans-serif;font-size:13px;font-weight:600;color:var(--navy);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.series-chip .chip-n{margin-left:6px;font-family:var(--en);font-size:11px;font-weight:800;color:var(--gray)}
+.series-chip.is-active{background:var(--gold);border-color:var(--gold);color:var(--navy-solid)}
+.series-chip.is-active .chip-n{color:var(--navy-solid)}
+.series-chip:hover{border-color:var(--aqua)}
+html:not([data-theme="light"]) .series-chip{border-color:rgba(143,184,214,.38);background:rgba(8,20,38,.45)}
+html:not([data-theme="light"]) .series-chip.is-active{background:var(--gold);border-color:var(--gold);color:var(--navy-solid)}
+.notes-count{margin:14px 0 0;font-family:var(--en);font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--aqua)}
+.series-group{margin-top:28px}
+.series-group:first-child{margin-top:10px}
+.series-group-title{display:flex;align-items:baseline;gap:10px;color:var(--navy);font-family:var(--cn);font-size:18px;font-weight:700}
+.series-count{font-family:var(--en);font-size:12px;font-weight:800;color:var(--navy-solid);background:var(--gold);border-radius:999px;padding:2px 8px}
+.series-blurb{margin:4px 0 6px;max-width:64ch;font-family:"Plus Jakarta Sans","Noto Sans SC",sans-serif;font-size:13.5px;line-height:1.5;color:var(--gray)}
+.archive-rows{border-top:1px solid var(--line)}
+.archive-row{display:grid;grid-template-columns:6.8rem minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:11px 8px 11px 12px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.archive-row time{font-family:var(--en);font-variant-numeric:tabular-nums;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:var(--aqua)}
+.archive-title{font-family:var(--cn);font-size:15.5px;font-weight:600;line-height:1.45;color:var(--navy)}
+a.archive-row:hover{background:rgba(72,169,197,.08)}
+a.archive-row:hover .archive-title{color:var(--aqua)}
+.archive-row.is-featured{box-shadow:inset 3px 0 0 var(--gold)}
+.archive-flag{display:inline-block;margin-left:8px;font-family:var(--en);font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--navy-solid);background:var(--gold);border-radius:999px;padding:2px 7px;vertical-align:2px}
+.archive-end{display:flex;gap:8px;align-items:center;justify-content:flex-end}
+.archive-pending{font-family:var(--cn);font-size:11px;font-weight:700;color:var(--gray);border:1px solid var(--line);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.archive-series{font-family:var(--cn);font-size:12px;font-weight:600;color:var(--gray);white-space:nowrap}
+.archive-empty{padding:28px 8px;color:var(--gray)}
+#popular .wall-cta{margin-top:36px}
+@media (max-width:900px){
+  .fund-grid,.sig-grid{grid-template-columns:1fr}
+  .fund-lead-title{font-size:18px}
+}
+@media (max-width:680px){
+  .archive-row{grid-template-columns:1fr auto;grid-template-areas:"time end" "title title";gap:2px 10px;padding:12px 4px}
+  .archive-row time{grid-area:time}
+  .archive-title{grid-area:title}
+  .archive-end{grid-area:end}
+  #notesSearch{width:100%}
+  .archive-toolbar{align-items:stretch}
 }

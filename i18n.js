@@ -109,10 +109,15 @@
     { s: '.vid-date', en: 'Aug 15, 2026 · <span class="vid-eng">12 reactions</span>', zh: '2026 年 8 月 15 日 · <span class="vid-eng">12 次互动</span>' },
     { s: '.vid-link', en: 'Watch on LinkedIn →', zh: '在领英观看 →' },
 
-    /* WeChat articles */
-    { s: '#popular .kicker', en: '— 精选文章 —', zh: '— 精选文章 —' },
-    { s: '#popular h2', en: 'Latest on 李佛创投笔记', zh: '《李佛创投笔记》最新文章' },
-    { s: '#popular .section-sub', en: 'Selected deep-dive articles from the WeChat blog, newest first.', zh: '精选公众号深度文章，最新在前。' },
+    /* 李佛创投笔记 — fund highlights + full archive */
+    { s: '#popular .kicker', en: '— Li Fo Venture Notes —', zh: '— 李佛创投笔记 —' },
+    { s: '#popular h2', en: 'University funds &amp; the archive', zh: '大学基金与全部文章' },
+    { s: '#popular .section-sub', en: 'The HKU, HKUST and HKBU funds, a few signature essays, then all 190 pieces of 李佛创投笔记 from February to November 2026.', zh: '港大、港科大与浸大三只联名基金，几篇代表作，以及《李佛创投笔记》2026年2月至11月的全部190篇。' },
+    { s: '#notesFundsLabel', en: 'University funds', zh: '大学联名基金' },
+    { s: '#notesSigLabel', en: 'Signature essays', zh: '代表作' },
+    { s: '#notesArchiveTitle', en: 'Full archive', zh: '全部文章' },
+    { s: '#notesArchiveLead', en: 'All 190 articles are listed here, including the ones featured above. Five entries have no link yet — the catalogue marks them 链接待补.', zh: '全部 190 篇都在这里，包括上方精选。其中 5 篇在目录里标注为「链接待补」，页面只列出标题和日期。' },
+    { s: '#notesSearchLabel', en: 'Search article titles', zh: '搜索文章标题' },
     { s: '#popular .wall-cta a', en: 'Browse all on WeChat →', zh: '在微信查看全部 →' },
 
     /* Highlights */
@@ -227,6 +232,7 @@
     if (y) y.textContent = new Date().getFullYear();
     try { localStorage.setItem('fl-lang', lang); } catch (e) { /* private mode */ }
     window.__flLang = lang;
+    document.dispatchEvent(new CustomEvent('fl-lang', { detail: lang }));
   }
 
   function initLang() {
