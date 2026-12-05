@@ -99,7 +99,7 @@
     { s: '#posts .section-sub', en: 'Recent posts from <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a>.', zh: '来自 <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a> 的最新帖子。' },
     { s: '#posts .wall-cta a', en: 'See all activity on LinkedIn', zh: '在领英查看全部动态' },
 
-    /* Video section — LinkedIn embed + side text */
+    /* Video section — native player + side text */
     { s: '#videos .kicker', en: '— Video Notes —', zh: '— 视频笔记 —' },
     { s: '#videos h2', en: 'From the deal table, in his own voice', zh: '来自交易一线的第一视角' },
     { s: '#videos .section-sub', en: 'Short video reflections from <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a> on LinkedIn — venture capital, university spin-offs and the Greater Bay Area ecosystem.', zh: '来自 <a href="https://www.linkedin.com/in/fredkli" target="_blank" rel="noopener">@fredkli</a> 的领英短视频——风险投资、大学衍生企业与大湾区生态。' },
