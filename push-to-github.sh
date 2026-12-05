@@ -32,5 +32,5 @@ echo "Pushing to origin main..."
 git push origin main
 
 echo ""
-echo "Done! Check your site at: https://lklfred-design.github.io/fred-li/"
+echo "Done! Check your site at: https://lifoventure.vc/"
 echo "GitHub Pages may take 1-3 minutes to update."
