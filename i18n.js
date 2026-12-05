@@ -43,6 +43,7 @@
     { s: '.hero-tags li:nth-of-type(3)', en: 'University Spin-offs', zh: '大学衍生企业' },
     { s: '.hero-tags li:nth-of-type(4)', en: 'Greater Bay Area', zh: '大湾区' },
     { s: '.hero-tags li:nth-of-type(5)', en: 'Venture Education', zh: '创投教育' },
+    { s: '.hero-cta .btn', en: 'LinkedIn', zh: '领英' },
     { s: '.avatar-name', en: 'Fred Li', zh: '李冠乐' },
     { s: '.avatar-sub', en: 'Investor · Educator · Ecosystem Builder', zh: '投资人 · 教育者 · 生态建设者' },
 
@@ -208,7 +209,7 @@
     { s: '.footer-links a[href*="gobi.vc"]', en: 'Gobi Partners', zh: '戈壁创投' },
     { s: '.footer-links a[href*="linkedin"]', en: 'LinkedIn', zh: '领英' },
     { s: '#logoBandTitle', en: 'Firms &amp; institutions I serve and teach with', zh: '任职与合作机构' },
-    { s: '.footer-copy', en: '&copy; <span id="year"></span> Fred Li. All rights reserved. · Last updated: Jul 15, 2026', zh: '&copy; <span id="year"></span> 李冠乐 Fred Li · 版权所有 · 最后更新：2026年7月15日' }
+    { s: '.footer-copy', en: '&copy; <span id="year"></span> Fred Li. All rights reserved. · Last updated: Dec 05, 2026', zh: '&copy; <span id="year"></span> 李冠乐 Fred Li · 版权所有 · 最后更新：2026年12月5日' }
   ];
 
   function applyLang(lang) {
