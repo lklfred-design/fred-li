@@ -1,6 +1,6 @@
 # Fred Li (李冠乐) · 李佛创投笔记
 
-> Last updated: Sep 21, 2026
+> Last updated: Dec 5, 2026
 
 > Personal website of Fred Li (李冠乐, Li Koon Lok), Managing Director & Head of University Ventures at Gobi Partners, based in Hong Kong. He invests in university spin-offs, deep tech, healthcare & biotech, AI & robotics, and greentech across Hong Kong and the Greater Bay Area, and writes the Chinese-language WeChat blog 李佛创投笔记 (Li Fo Venture Notes).
 
@@ -40,24 +40,33 @@
 
 ## Selected press coverage
 
+- The Manila Times (Nov 2026): PH startups need more funding, regional links — roundtable interview at Cyberport Venture & Capital Forum 2026 — https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027
+- Hong Kong Baptist University (Nov 2026): HKBU launches two flagship entrepreneurship funds — https://www.hkbu.edu.hk/en/whats-new/press-release/2026/1124-hkbu-launches-two-flagship-entrepreneurship-funds-to-propel-startup-growth-and-accelerate-the-translation-of-cutting-edge-research.html
+- Tech in Asia (Nov 2026): After missing China's LLM wave, Gobi backs university labs — https://www.techinasia.com/product-picking-approach-digital-wealth/next
+- 腾讯新闻 (Jul 2026): X-Day 西丽湖路演社香港科创专场 panel — https://news.qq.com/rain/a/20260703A076CE00
 - 動脈网 VCBeat (Jun 2026): 专访Gobi-RIF基金 — https://caifuhao.eastmoney.com/news/20260608080756415423740
 - 凤凰网财经 (May 2026): 地缘因素成企业出海阻碍 风投机构需陪伴企业共渡难关 — https://finance.ifeng.com/c/8tTQE5R5QbW
 - 動脈网 VCBeat Health (Apr 2026): 专访戈壁–港大基金 I — https://www.vbdata.cn/1519072786
+- 港大经管学院校友会 (Apr 2026): HKU × Pepperdine trans-Pacific dialogue panel — https://bsalumni.hkubs.hku.hk/zh-hans/news_events/Event_Pepperdine_20260424
 - DealStreetAsia (Mar 2026): HKU, Gobi debut $30.6m joint fund — https://www.dealstreetasia.com/stories/hku-gobi-joint-venture-fund-476898
 - South China Morning Post (Mar 2026): HKIC, Gobi Partners and HKU team up — https://www.scmp.com/business/banking-finance/article/3347689/hkic-gobi-partners-and-hku-team-fund-backing-university-research-start-ups
 - DealStreetAsia (Oct 2025): HKUST, Gobi launch early stage-focused venture fund — https://www.dealstreetasia.com/stories/hkust-gobi-launch-new-venture-fund-459809
 - DealStreetAsia (Sep 2025): HK university licensing & biotech, featuring Fred Li — https://www.dealstreetasia.com/stories/hk-university-licensing-biotech-455013
 - RTHK 香港電台 (Jun 2025): 《一桶金》投資月論壇 AI panel — https://news.rthk.hk/rthk/ch/news-programmes/this-episode.htm?cmsid=100&episode_id=1028973
+- 中通社 China News Service (May 2025): 香港期望成为耐心资本的「深科技」试验场 — https://www.hkna.com/c/2025/0523/7496.shtml
 - DealStreetAsia (Dec 2023): HK's universities to play a more active role in backing startups, says Fred Li — https://www.dealstreetasia.com/stories/hk-universities-to-back-startups-374586
 
-## Latest writing / 近期文章 (updated Sep 21, 2026)
+## Latest writing / 近期文章 (updated Dec 5, 2026)
 
 WeChat (李佛创投笔记):
-- 香港出了第一份五年规划 — Sep 20, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1789924630&ver=6978&signature=Dfosay*dS7M-PJhYVjhcmHOJn4x8RGKSHI*U3UxNySqVdnlya8R8TCu3L*CnNmXrNHy*1Om8adfxQzc4Oj*dFcZ2FOJ026ozatp-BDlb7Xr1l7flknU9LKIYHQQDcOz1&new=1
-- 创投行记|一群人因为文字,留在了西安(送中秋福利) — Sep 19, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS1EhLTDWJRkHiOSGSqYHdPqtsAKof5hGU1qXa8Fplpd95iO1N3XoNzwoMRy_0y36EiXgUsAb0I93Vm-xeLnTNqbwdDVbG44JTcDEXyKAvqUgEEaiU0yYnOh0hhFQuwtEpKGw1pmumiYXjYa2L0veHctHe-9BSUlONhgSkCiDh4qljnCvUbqpWG2dHJFcCNkotN6rg-UUZ7XXdbKE8poIVp06Ebq8fk9diw..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=546D51F51988A23F484113AA04A0350748A78A586AB01507
-- 听完郭毅可院士分享,我看到了香港发力AI的格局 — Sep 16, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS1EhLTDWJRkHtiZRL0QumsitsAKof5hGU1qXa8Fplpd95iO1N3XoNzwoMRy_0y36EiXgUsAb0I93Vm-xeLnTNqbwdDVbG44JTX0tSRFrcaEfisEU5t_Eb33kAWXSgIPQOOFgKGrxslXKD5ro6kWDxxjs2APXtBc9L5uudtYsAjq8qyuTxJOwMMP4NIowFDu7zfNIRP6isC-kCBdzsYlt1bKq3X8EKMKOIA..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=546D5CDA58C6ED71080F53E544F17BE00924D4F06AB01509
-- 创投求贤令 • 坐标大湾区 — Sep 15, 2026 — https://weixin.sogou.com/link?url=dn9a_-gY295K0Rci_xozVXfdMkSQTLW6cwJThYulHEtVjXrGTiVgS1EhLTDWJRkHiOSGSqYHdPqtsAKof5hGU1qXa8Fplpd95iO1N3XoNzwoMRy_0y36EiXgUsAb0I93Vm-xeLnTNqbwdDVbG44JTehD3MXNT6OrrVL5NR77pWY2yG0VmZqCKdxgXTSV6V_CbJiC4gXUHty018IjF1PEKAUSYBNDBXmPPAisupTaohw0MQgmhKgyEdfxB_tEMvsQfLrq7xj925wCn9lOoZLP2Q..&type=2&query=%E6%9D%8E%E4%BD%9B%E5%88%9B%E6%8A%95%E7%AC%94%E8%AE%B0&token=546D51F51988A23F484113AA04A0350748A78A586AB01507
-- 如何看懂投资人的真实需求 — Sep 10, 2026 — https://mp.weixin.qq.com/s?src=11&timestamp=1788713843&ver=6950&signature=9VVMgh0U6o03rBZVIQB6EFUcrFJH-Ar7IaDCO7ZtgjT9sgLWDQKtArSmAYsn78N0-U-cYNT5KdENJdqtMpnR6leZK4c0kUpd0v1mNqKhd3tCyK4fepzgl9wUz7T8mCrf&new=1
+- 一个VC投资人的农夫哲学：戈壁创投如何在香港高校播下硬科技的种子？ — Nov 27, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485923&idx=1&sn=e669e3178344bef06c3367b48156750e&chksm=f51d6355c26aea43031b0873eeaff1009f318948d82f3f324d627e635bab88741cc7546cb31b#rd
+- 我的教育狂执（三）：投资里的“治国平天下” — Nov 26, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485918&idx=1&sn=66ca71c5bd0fc99eb5c8c88a2b45e8ee&chksm=f51d6368c26aea7e905f7c798cacd674012d1466296185e982b6f690232fc091dcddafdac5b3#rd
+- 浸大七十周年，我们和浸大的第一只联名基金成立了 — Nov 24, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485897&idx=1&sn=141eb432c9e2a7b863c49f24ab17c657&chksm=f51d637fc26aea69b055f214ea928d8a96d24f6d33e3a30b32c07fed60f88199570d1b013320#rd
+- 聊聊到底啥是「技术转移」 — Nov 23, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485808&idx=1&sn=c2b0f521ee123c723aaa5cd8781a23eb&chksm=f51d63c6c26aead01a5eac64938806fd5ed52fbc369d4e5ce01914d805020f7af0d097bbd774#rd
+- 香港不只想做国际金融中心了：未来五年，它要把资本变成产业 — Nov 21, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485800&idx=1&sn=d4f6fd5608cb5b4d2233e714dfe9d694&chksm=f51d63dec26aeac86e79adec2fa945a417d9aedd7db9fa139bc652fcdc55272398c78724ba56#rd
+- 聊聊全球钱紧趋势下的香港定位 — Nov 20, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485798&idx=1&sn=ceb821a80d571e3bae6e66e60d605626&chksm=f51d63d0c26aeac6ebb71ba30fab6a6fc77e9c7f14ed67900bcdf1fcfac3f1ecfdde21822247#rd
+- AI4S制药这么火，但真正值钱的到底是什么？ — Nov 13, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485786&idx=1&sn=ae8053b57cf20058afd96e9135ef8c4b&chksm=f51d63ecc26aeafa413d200a3747afaec3a961f11b5860560a03de562d6c6d4e12df8987c419#rd
+- 楠得真心话 x 李佛访谈稿：让科研走出实验室 — Nov 09, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485775&idx=1&sn=6b38957556fd138a468907ce55b19ede&chksm=f51d63f9c26aeaefad7c6c58e3e92871b6b1b5342a12cf3987a1b8fd8110353bdb0bd7c9c5ee#rd
 
 LinkedIn:
 - 3 tasks I give #interns after they get converted to full-time at our #VC firm — Episode 2 of the 野路子 video series. Communication, execution, and breakthrough — the abilities that turn 'competent' into 'irreplaceable'. — Sep 11, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/

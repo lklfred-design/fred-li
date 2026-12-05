@@ -1,5 +1,229 @@
 [
   {
+    "title": "一个VC投资人的农夫哲学：戈壁创投如何在香港高校播下硬科技的种子？",
+    "date": "Nov 27, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485923&idx=1&sn=e669e3178344bef06c3367b48156750e&chksm=f51d6355c26aea43031b0873eeaff1009f318948d82f3f324d627e635bab88741cc7546cb31b#rd",
+    "summary": "An interview repost on Fred's 'VC farmer' philosophy and how Gobi plants deep-tech seeds in Hong Kong universities.",
+    "type": "interview",
+    "cover": "covers/art00.jpg"
+  },
+  {
+    "title": "我的教育狂执（三）：投资里的“治国平天下”",
+    "date": "Nov 26, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485918&idx=1&sn=66ca71c5bd0fc99eb5c8c88a2b45e8ee&chksm=f51d6368c26aea7e905f7c798cacd674012d1466296185e982b6f690232fc091dcddafdac5b3#rd",
+    "summary": "Part three of the 'My Educational Obsessions' series: what 治国平天下 means in the practice of investing.",
+    "type": "opinion",
+    "cover": "covers/art01.jpg"
+  },
+  {
+    "title": "浸大七十周年，我们和浸大的第一只联名基金成立了",
+    "date": "Nov 24, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485897&idx=1&sn=141eb432c9e2a7b863c49f24ab17c657&chksm=f51d637fc26aea69b055f214ea928d8a96d24f6d33e3a30b32c07fed60f88199570d1b013320#rd",
+    "summary": "Marking HKBU's 70th anniversary with the launch of Gobi's first joint venture fund with Hong Kong Baptist University.",
+    "type": "report",
+    "cover": "covers/art02.jpg"
+  },
+  {
+    "title": "聊聊到底啥是「技术转移」",
+    "date": "Nov 23, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485808&idx=1&sn=c2b0f521ee123c723aaa5cd8781a23eb&chksm=f51d63c6c26aead01a5eac64938806fd5ed52fbc369d4e5ce01914d805020f7af0d097bbd774#rd",
+    "summary": "A plain-language look at what technology transfer actually is.",
+    "type": "analysis",
+    "cover": "covers/art03.jpg"
+  },
+  {
+    "title": "香港不只想做国际金融中心了：未来五年，它要把资本变成产业",
+    "date": "Nov 21, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485800&idx=1&sn=d4f6fd5608cb5b4d2233e714dfe9d694&chksm=f51d63dec26aeac86e79adec2fa945a417d9aedd7db9fa139bc652fcdc55272398c78724ba56#rd",
+    "summary": "Repost: Hong Kong wants to be more than a financial centre — over the next five years it aims to turn capital into industry.",
+    "type": "analysis",
+    "cover": "covers/art04.jpg"
+  },
+  {
+    "title": "聊聊全球钱紧趋势下的香港定位",
+    "date": "Nov 20, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485798&idx=1&sn=ceb821a80d571e3bae6e66e60d605626&chksm=f51d63d0c26aeac6ebb71ba30fab6a6fc77e9c7f14ed67900bcdf1fcfac3f1ecfdde21822247#rd",
+    "summary": "On Hong Kong's positioning as money tightens globally.",
+    "type": "analysis",
+    "cover": "covers/art05.jpg"
+  },
+  {
+    "title": "AI4S制药这么火，但真正值钱的到底是什么？",
+    "date": "Nov 13, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485786&idx=1&sn=ae8053b57cf20058afd96e9135ef8c4b&chksm=f51d63ecc26aeafa413d200a3747afaec3a961f11b5860560a03de562d6c6d4e12df8987c419#rd",
+    "summary": "AI for Science in drug discovery is hot — but what is truly valuable in it?",
+    "type": "analysis",
+    "cover": "covers/art06.jpg"
+  },
+  {
+    "title": "楠得真心话 x 李佛访谈稿：让科研走出实验室",
+    "date": "Nov 09, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485775&idx=1&sn=6b38957556fd138a468907ce55b19ede&chksm=f51d63f9c26aeaefad7c6c58e3e92871b6b1b5342a12cf3987a1b8fd8110353bdb0bd7c9c5ee#rd",
+    "summary": "Transcript of Fred's 《楠得真心话》 interview: bringing research out of the lab.",
+    "type": "interview",
+    "cover": "covers/art07.jpg"
+  },
+  {
+    "title": "戈壁创投亮相CVCF2026，与香港数码港达成战略合作",
+    "date": "Nov 08, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485764&idx=1&sn=0b451192209a431abeb6de83ddc63787&chksm=f51d63f2c26aeae4bd1a80250f9de0918c108c063c99cf3844e9e30f09f6d12c716d51502837#rd",
+    "summary": "Repost: Gobi Partners at CVCF 2026 and its strategic partnership with Hong Kong Cyberport.",
+    "type": "report",
+    "cover": "covers/art08.jpg"
+  },
+  {
+    "title": "写了200多天公众号，接下来写一个更实用的系列",
+    "date": "Nov 04, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485748&idx=1&sn=b46ad6ac06f7c8ebeb70ca48b8a55ba8&chksm=f51d6382c26aea948b0dbe34e417fc7b8309e23b845c0a3798603eebb38d2620fc5e65966c3d#rd",
+    "summary": "After 200+ days of writing the account, Fred introduces a more practical new series.",
+    "type": "opinion",
+    "cover": "covers/art09.jpg"
+  },
+  {
+    "title": "创投没有大家想象的那么容易",
+    "date": "Oct 27, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485715&idx=1&sn=f905ad1f258f6bb8bbce1f055e476314&chksm=f51d63a5c26aeab3f39423c4aa7dce5faa814640429a59b138f450edcb99d81dc05cb3e78258#rd",
+    "summary": "Why venture capital is not as easy as people think.",
+    "type": "opinion",
+    "cover": "covers/art10.jpg"
+  },
+  {
+    "title": "「李佛」这个名字的由来",
+    "date": "Oct 25, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485705&idx=1&sn=2808a9454341a2345bceca7b31facb99&chksm=f51d63bfc26aeaa9af89a7edeec29dba7e10e19f9a7c92cccecaf56d0f35a59fde2a2b365c1f#rd",
+    "summary": "The story behind the pen name 李佛 (Li Fo).",
+    "type": "opinion",
+    "cover": "covers/art11.jpg"
+  },
+  {
+    "title": "弱者才怕裸辞",
+    "date": "Oct 24, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485695&idx=1&sn=ec887fcb08b013844920f396d89f79db&chksm=f51d6249c26aeb5fbcd33e021c5e33fe9b531998cf25b26bd98ac260a0db6cc82cb013dc77f9#rd",
+    "summary": "Only the weak fear quitting without a next job lined up — a view on careers and risk.",
+    "type": "opinion",
+    "cover": "covers/art00.jpg"
+  },
+  {
+    "title": "奇绩被美制裁，只是水面上看得见的一角",
+    "date": "Oct 22, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485688&idx=1&sn=40dacbe191f7a2e66e885662b8cf03fb&chksm=f51d624ec26aeb58c14bd5d6eded6ea17c750e28365f78cd30488f717d350a651a68af7fb1ff#rd",
+    "summary": "US sanctions on MiraclePlus (奇绩) are only the visible tip of the iceberg.",
+    "type": "analysis",
+    "cover": "covers/art01.jpg"
+  },
+  {
+    "title": "港大创新节：来的人越来越多，3个关键字值得说说",
+    "date": "Oct 21, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485682&idx=1&sn=a4c60b94fbeb171db1d35311de790f96&chksm=f51d6244c26aeb52629ec56b7384361d640a5bfe650341cc183a4a4b370906e3a535ba2dc9ae#rd",
+    "summary": "HKU Innovation Festival keeps drawing bigger crowds — three keywords worth discussing.",
+    "type": "report",
+    "cover": "covers/art02.jpg"
+  },
+  {
+    "title": "“你跟我接触的投资人很不同”",
+    "date": "Oct 17, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485664&idx=1&sn=5e42dac4209276d6ce07824b37cd6298&chksm=f51d6256c26aeb40778e93879704de769efca089e8b9bfe8cb14e82e9778715d75799067a133#rd",
+    "summary": "Reflections sparked by the remark 'You are very different from the investors I've met'.",
+    "type": "opinion",
+    "cover": "covers/art03.jpg"
+  },
+  {
+    "title": "香港科技大学再创一支先例基金",
+    "date": "Oct 16, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485652&idx=1&sn=e50d73b87f5e9a5585d95a56735f2053&chksm=f51d6262c26aeb7449aa8cb6ee750a55f3674b45c28ff54c84bb4b3d23f71e4727ea7d5c3d0b#rd",
+    "summary": "HKUST sets another precedent with a new fund.",
+    "type": "report",
+    "cover": "covers/art04.jpg"
+  },
+  {
+    "title": "港大早把投资心法写进了校训",
+    "date": "Oct 12, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485637&idx=1&sn=62b658996ae3274a2bd9bfac7e32e587&chksm=f51d6273c26aeb654f5f8f4c3852902fb667ad4c92fb2eb48e4d7460b30898dd891385a4aab0#rd",
+    "summary": "How HKU's university motto already captures the essence of investing.",
+    "type": "opinion",
+    "cover": "covers/art05.jpg"
+  },
+  {
+    "title": "喜讯 | 戈壁创投联合投资NIMO，AI眼镜终于迎来了掀桌子的人",
+    "date": "Oct 11, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485628&idx=1&sn=2172983f0e5275001eb018671d65c33f&chksm=f51d620ac26aeb1c688ec4f57e612c87a47a2fc599b4600c5a5b7e4bbb03a10a415035fe79c7#rd",
+    "summary": "Repost: Gobi co-invests in NIMO and its AI glasses.",
+    "type": "report",
+    "cover": "covers/art06.jpg"
+  },
+  {
+    "title": "珍惜那个愿意捶打你的人",
+    "date": "Oct 10, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485621&idx=1&sn=9dac832512748f5de1147322c46da386&chksm=f51d6203c26aeb15c1792b2bbd0d4e24fa4f58980a0800b69cbc65a7c851baee13a228f45ac1#rd",
+    "summary": "Treasure the people willing to toughen you up.",
+    "type": "opinion",
+    "cover": "covers/art07.jpg"
+  },
+  {
+    "title": "香港已经过了「煮饭仔」的创业年代",
+    "date": "Oct 08, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485610&idx=1&sn=70e0e1cd2b567ed342fd9c92eda6f367&chksm=f51d621cc26aeb0aee2a84601d86924775f0c7dabdcaf2ff828f86b5fcca982f07a06f14e3b7#rd",
+    "summary": "Hong Kong is past the era of 'playing house' startups.",
+    "type": "opinion",
+    "cover": "covers/art08.jpg"
+  },
+  {
+    "title": "三家公司估值加起来5万亿，创投正在吞噬世界？",
+    "date": "Oct 05, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485604&idx=1&sn=c5057518f29b6a470d81007ff852f0f8&chksm=f51d6212c26aeb0412b82d77e96ac77dec861ddf64924cb2ac6f7508333a14a090cd28968621#rd",
+    "summary": "Three companies worth a combined 5 trillion — is venture capital eating the world?",
+    "type": "analysis",
+    "cover": "covers/art09.jpg"
+  },
+  {
+    "title": "创投一线战狼论｜我的教育狂执（二）：港大篇",
+    "date": "Oct 02, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485595&idx=1&sn=0ce480741944d75c641b89ddd8e2d42f&chksm=f51d622dc26aeb3baaf38a397fc3913337b7b2c5ae4134f042e588cfc5f62ec3ecd03cd588d9#rd",
+    "summary": "Part two of 'My Educational Obsessions': the HKU chapter, on frontline VC grit.",
+    "type": "opinion",
+    "cover": "covers/art10.jpg"
+  },
+  {
+    "title": "投资人手记 | 2026年最后四分之一：打自己两巴掌",
+    "date": "Sep 29, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485578&idx=1&sn=b7dd22099940fbe21b3784c274ff396d&chksm=f51d623cc26aeb2ab65b04e8db856fd264a3c228e7dc62c806f11eac9f6fefe48ad6b1036fea#rd",
+    "summary": "Investor's notes for the last quarter of 2026: two slaps to wake myself up.",
+    "type": "opinion",
+    "cover": "covers/art11.jpg"
+  },
+  {
+    "title": "电影《奥德赛》是怎么教训投资人的",
+    "date": "Sep 28, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485572&idx=1&sn=7dfefeab9a8a733e5a1de1cfc41ea20f&chksm=f51d6232c26aeb2492647e53eb1bc5293520fe1ff8fa51e47e71ec1a965394b91b174013824f#rd",
+    "summary": "Lessons investors can take from the film The Odyssey.",
+    "type": "review",
+    "cover": "covers/art00.jpg"
+  },
+  {
+    "title": "活动回顾｜戈壁创投与GUIDE率领科技代表团访问哈萨克斯坦及乌兹别克斯坦",
+    "date": "Sep 25, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485566&idx=1&sn=569615454272e1627e6f8cbd0447b0fb&chksm=f51d62c8c26aebde943f3d2b6866f632f36d60dc195a1ba3ed07dcb0ed92c7c1f8540984848f#rd",
+    "summary": "Event recap: Gobi Partners and GUIDE lead a technology delegation to Kazakhstan and Uzbekistan.",
+    "type": "report",
+    "cover": "covers/art01.jpg"
+  },
+  {
+    "title": "解读医药工业发展“十五五”规划：真正的信号，是四个字",
+    "date": "Sep 23, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485553&idx=1&sn=e84f5d01e7537fb879eb1a5238db09c1&chksm=f51d62c7c26aebd16791da4fb8c7952f63ad5763a4b134bf13bd2693983d927c1a2dc3549995#rd",
+    "summary": "Reading the pharmaceutical industry's 15th Five-Year Plan: the real signal lies in four characters.",
+    "type": "analysis",
+    "cover": "covers/art02.jpg"
+  },
+  {
+    "title": "香港浸会大学教学手记：关于教育，我的三个狂执",
+    "date": "Sep 21, 2026",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485536&idx=1&sn=61141b4baf03996d8243cdd30e36e59a&chksm=f51d62d6c26aebc0afda3e6d6798d9c976e717f0283ab4ce73d2e6a82f3b516c8d851eb1057d#rd",
+    "summary": "HKBU teaching notes: my three obsessions about education.",
+    "type": "opinion",
+    "cover": "covers/art03.jpg"
+  },
+  {
     "title": "香港出了第一份五年规划",
     "date": "Sep 20, 2026",
     "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1789924630&ver=6978&signature=Dfosay*dS7M-PJhYVjhcmHOJn4x8RGKSHI*U3UxNySqVdnlya8R8TCu3L*CnNmXrNHy*1Om8adfxQzc4Oj*dFcZ2FOJ026ozatp-BDlb7Xr1l7flknU9LKIYHQQDcOz1&new=1",
