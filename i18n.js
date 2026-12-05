@@ -34,9 +34,10 @@
 
     /* Hero */
     { s: '.eyebrow-loc', en: 'Greater Bay Area · 大湾区', zh: '大湾区 · Greater Bay Area' },
-    { s: '.hero-text h1', en: 'Fred Li', zh: '李冠乐 <span class="name-en">Fred Li</span>' },
+    { s: '.hero-head h1', en: 'Fred Li', zh: '李冠乐 <span class="name-en">Fred Li</span>' },
     { s: '.hero-role', en: 'Managing Director &amp; Head of University Ventures · <a href="https://www.gobi.vc" target="_blank" rel="noopener">Gobi Partners</a>', zh: '董事总经理 · 大学创投负责人 · <a href="https://www.gobi.vc" target="_blank" rel="noopener">戈壁创投 Gobi Partners</a>' },
     { s: '.hero-lede', en: 'Turning breakthrough university research into scalable ventures — investing, teaching and building the deep-tech and Life Sciences ecosystem across Hong Kong and the Greater Bay Area.', zh: '专注把突破性的大学科研成果转化为可规模化的公司——在香港与大湾区投资、授课，并构建深科技与生命科学创业生态。' },
+    { s: '.hero-bio', en: 'As an educator, he teaches 100+ hours a year across six Hong Kong universities.', zh: '作为创投教育者，他每年在六所香港高校授课超过100小时。' },
     { s: '.hero-tags li:nth-of-type(1)', en: 'Deep Tech', zh: '深科技' },
     { s: '.hero-tags li:nth-of-type(2)', en: 'Life Sciences', zh: '生命科学' },
     { s: '.hero-tags li:nth-of-type(3)', en: 'University Spin-offs', zh: '大学衍生企业' },
