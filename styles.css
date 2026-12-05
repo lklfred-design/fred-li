@@ -398,7 +398,7 @@ a.nav-btn-wc:hover{background:var(--gold-bright);border-color:var(--gold-bright)
 .post-card.feature .post-eng{color:var(--gold-bright)}
 .wall-cta{margin-top:30px;text-align:center}
 
-/* VIDEO — side-by-side LinkedIn embed + site-rendered bilingual text */
+/* VIDEO — native 16:9 player + site-rendered bilingual text */
 .vid-card{
   display:grid;
   grid-template-columns:1.15fr 1fr;
@@ -417,20 +417,24 @@ a.nav-btn-wc:hover{background:var(--gold-bright);border-color:var(--gold-bright)
 html:not([data-theme="light"]) .vid-card{box-shadow:0 18px 50px rgba(0,0,0,.55),0 0 30px rgba(72,169,197,.14)}
 html:not([data-theme="light"]) .vid-card:hover{box-shadow:0 22px 56px rgba(0,0,0,.7),0 0 46px rgba(72,169,197,.28)}
 
-.vid-frame-wrap{position:relative;background:#000;overflow:hidden;min-height:340px}
-.vid-frame-wrap iframe{
-  width:100%;
-  height:570px;
-  border:0;display:block;
-  /* Crop LinkedIn's default bottom text + engagement bar by translating up & scaling */
-  transform:translateY(-30px) scale(1.08);
-  transform-origin:top center;
+.vid-frame-wrap{
+  position:relative;
+  background:#000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:0;
 }
-/* Mask any LinkedIn UI bleed at the bottom of the cropped iframe */
-.vid-frame-wrap::after{
-  content:"";position:absolute;left:0;right:0;bottom:0;height:42px;
-  background:linear-gradient(180deg,transparent 0%,rgba(8,21,40,.85) 70%,var(--deep-navy) 100%);
-  pointer-events:none;
+.vid-frame-wrap video{
+  width:100%;
+  height:auto;
+  aspect-ratio:16/9;
+  display:block;
+  background:#000;
+}
+.vid-frame-wrap video:focus-visible{
+  outline:2px solid var(--gold-bright);
+  outline-offset:-4px;
 }
 
 .vid-text{padding:32px 30px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
@@ -456,7 +460,6 @@ html:not([data-theme="light"]) .vid-meta{color:var(--aqua-light)}
 
 @media (max-width:720px){
   .vid-card{grid-template-columns:1fr}
-  .vid-frame-wrap iframe{height:480px;transform:translateY(-20px) scale(1.05)}
   .vid-text{padding:24px 20px}
   .vid-title{font-size:17px}
 }

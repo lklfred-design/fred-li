@@ -427,7 +427,7 @@
     </div>
   </section>
 
-  <!-- VIDEO — LinkedIn video embed, side-by-side with site-rendered bilingual text -->
+  <!-- VIDEO — self-hosted 16:9 player, side-by-side with site-rendered bilingual text -->
   <section class="section section-alt" id="videos">
     <div class="section-head reveal">
       <span class="kicker">— Video Notes —</span>
@@ -436,16 +436,18 @@
     </div>
 
     <article class="vid-card reveal" id="videoFeature">
-      <!-- LEFT: cropped LinkedIn official video embed (plays in-page) -->
+      <!-- LEFT: native player. LinkedIn's feed embed is a post card, so the file is hosted here. -->
       <div class="vid-frame-wrap">
-        <iframe
-          src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7494278130082164736"
-          height="570"
-          width="504"
-          frameborder="0"
-          allowfullscreen=""
-          title="Fred Li — Hong Kong needs farmer-type investors"
-          loading="lazy"></iframe>
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          poster="video/farmer-type-investors-poster.jpg"
+          width="1138"
+          height="640"
+          aria-label="Fred Li — Hong Kong needs farmer-type investors">
+          <source src="video/farmer-type-investors-640p.mp4" type="video/mp4">
+        </video>
       </div>
 
       <!-- RIGHT: site-rendered bilingual text panel (own design language) -->
