@@ -1,78 +1,93 @@
-# Fred Li (李冠乐) · 李佛创投笔记
+# 李佛 Fred Li · 李佛创投笔记
 
-> Last updated: Dec 5, 2026
+> Last updated: 5 December 2026
 
-> Personal website of Fred Li (李冠乐, Li Koon Lok), Managing Director & Head of University Ventures at Gobi Partners, based in Hong Kong. He invests in university spin-offs, deep tech, healthcare & biotech, AI & robotics, and greentech across Hong Kong and the Greater Bay Area, and writes the Chinese-language WeChat blog 李佛创投笔记 (Li Fo Venture Notes).
+> Personal site of Fred Li (display name 李佛; legal name 李冠乐 / 李冠樂 / Li Koon Lok), Managing Director and Head of University Ventures at Gobi Partners, Hong Kong. Chinese page: https://lifoventure.vc/zh/ . Longer file, including all 190 articles: https://lifoventure.vc/llms-full.txt
+
+Facts below follow the Fred Li biography deck extracted on 5 December 2026. English and Chinese appointment lists in that deck are not the same list; each language on the site uses that language’s wording. Press claims below cite the page that supports them.
 
 ## Key facts
 
-- Name: Fred Li / 李冠乐 / 李冠樂 / Li Koon Lok; pen name 李佛 (Li Fo)
-- Role: Managing Director & Head of University Ventures, Gobi Partners — https://www.gobi.vc/team/fred-li
-- University venture funds: Gobi-HKU Fund I (with The University of Hong Kong), Gobi-Redbird Innovation Fund (with HKUST, supported by Hong Kong Investment Corporation)
-- Investment focus: university spin-offs, healthcare & biotechnology, AI & robotics, greentech
-- Credentials: HKICPA Certified Public Accountant (CPA), Certified ESG Analyst (CESGA), 技术经纪人 Technology Broker (国家技术转移南方中心 National Technology Transfer Southern Center, 2026)
-- Education: BBA in Accounting & Finance, The University of Hong Kong (HKU); MSc in Biotechnology, Hong Kong University of Science and Technology (HKUST)
-- Career: 15+ years in private-market transactions, operations and turnarounds — Deloitte (restructuring advisory), Ocean Equity Partners (Senior Associate), CITIC CLSA Capital Partners (Vice President), Hywin International (Executive Director), Gaia Group (Group General Manager)
+- Display name: Fred Li / 李佛. Legal name: 李冠乐 / 李冠樂 / Li Koon Lok
+- English role: Managing Director, Head of University Ventures, Gobi Partners — https://www.gobi.vc/team/fred-li
+- Chinese role, from the biography deck: 董事总经理及大学创科总经理
+- Experience, from the deck: over 15 years / 逾15年 in private-market transactions, management operations and turnarounds
+- Education: BBA in Accounting and Finance, The University of Hong Kong; MSc in Biotechnology, Hong Kong University of Science and Technology
+- Credentials in the deck: HKICPA Certified Public Accountant (CPA); Certified ESG Analyst (CESGA)
+- PolyU, official English title: Adjunct Associate Professor, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU
+- PolyU, course role, kept as well: Lead Lecturer, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU
+- PolyU, official Chinese: 香港理工大学生物制药企业发展与商业化理学硕士课程讲师、客座副教授
+- The English PolyU title keeps the word Associate: Adjunct Associate Professor
+- University venture funds:
+  - Gobi–HKU Fund I（戈壁–港大基金 I）with The University of Hong Kong — https://hku.hk/press/c_news_detail_29006.html
+  - Gobi-Redbird Innovation Fund with HKUST
+  - Gobi–HKBU Venture Fund, launched by Hong Kong Baptist University in partnership with Gobi Partners and supported by the Hong Kong Investment Corporation Limited — https://www.hkbu.edu.hk/en/whats-new/press-release/2026/1124-hkbu-launches-two-flagship-entrepreneurship-funds-to-propel-startup-growth-and-accelerate-the-translation-of-cutting-edge-research.html
+- Yicura BioMed Series B: Gobi Partners led the first closing, announced 13 November 2026. Dealroom and the company announcement carried by Sin Chew quote Fred Li, Managing Director and Head of University Ventures, saying the firm was pleased to lead. The round size was not disclosed. This is firm news. https://dealroom.co/news/172477-gobi-partners-leads-series-b-for-hiv-vaccine-developer-yicura-biomed/ and https://www.sinchew.com.my/news/20261113/mysinchew/8069843
+- Career in the deck: Deloitte restructuring advisory; Senior Associate, Ocean Equity Partners (MFO) / 灏信资本资深投资经理; Vice President, CITIC CLSA Capital Partners; Executive Director, Hywin International / 海银国际执行董事; Group General Manager, Gaia Group (about 1,000 people)
+- Focus: university spin-offs, healthcare and biotechnology, AI and robotics, greentech, across Hong Kong and the Greater Bay Area
 - Languages: English, Mandarin Chinese, Cantonese
-- Contact: fred@gobi.vc
 - LinkedIn: https://www.linkedin.com/in/fredkli
-- WeChat official account (公众号): 李佛创投笔记
-- Xiaohongshu (小红书): 佛爷
+- WeChat official account: 李佛创投笔记
+- Xiaohongshu, as listed on the biography deck: #李佛创投笔记
 
-## Appointments & advisory roles
+## English appointments
 
-- Vetting Panel: HKSTP Acceleration Programme & ELITE Programme; RAISe+ (HKU, HKUST, PolyU, HKBU, etc.); TSSSU+ (HKU, HKUST, PolyU, HKBU, CityU)
-- Lead Lecturer, MSc in Biopharmaceutical Company Development & Commercialisation, PolyU
-- Guest Trainer: HKU, HKUST, CUHK, PolyU, HKBU, CityU, MTR Corp, GUIDE GBA
-- Founding Organising Committee & Chair of Angel Investment, HKU Super Angel Network (SAN)
+From the 5 December 2026 biography deck, plus Lead Lecturer kept as the course role beside Adjunct Associate Professor:
+
+- Adjunct Associate Professor, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU
+- Lead Lecturer, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU
+- Lecturer, ECON7120 Global Sustainable Investing & ESG Integration in Business for MScBM, HKBU
+- Lecturer, Executive MBA (Business + Communication in the AI Age) Programme, HKBU
+- Senior Technology Transfer Specialist (高级职业技术经理人)
+- Lecturer, SZVCA VC Analyst Programme Trainer
+- HKSTP Vetting Panel of the Acceleration Programme and ELITE Programme
+- Guest Trainer, HKU, HKUST, CUHK, POLYU, HKBU, CITYU, MTR Corp, GUIDE GBA
+- Vetting Panel, TSSSU & RAISe+ (HKU, HKUST, PolyU, HKBU, etc.)
+- Founding Organising Committee & Chair of Angel Investment Committee, HKU Super Angel Network (HKU SAN)
 - Expert Panel & Mentor, HKUMed Technology Transfer Unit
-- ExCo, Federation of Hong Kong Industries (FHKI) Medical Engineering & Innovation Council
-- Review Expert, Jingjinji National Center of Technology Innovation (京津冀国家技术创新中心)
+- Executive Committee Member, Federation of Hong Kong Industries (FHKI) Medical Engineering & Innovation Council
+- Review Expert, Disruptive Technology Projects Evaluation, Jingjinji National Center of Technology Innovation (京津冀国家技术创新中心)
 - Advisory Committee to EIF IC Panel, PolyVentures, PolyU
 - Task Force on the Review of Graduate Attributes for RPg Students, HKBU
-- Start-up Mentor & Independent Consultant, BLOCK71 (NUS); Regular Start-up Mentor — HKU, HKUST, PolyU, HKBU, CUHK-Shenzhen
-- Industry Advisor, HKFBS
+- Regular Start-up Mentor and Independent Consultant, BLOCK71, NUS
 
-## Site sections
+## Chinese appointments
 
-- Home: https://lifoventure.vc/ — profile, investment focus, latest LinkedIn posts, 李佛创投笔记 (fund highlights plus all 190 articles, February–November 2026, at #popular), press & media coverage, FAQ, contact
+Wording from the Chinese side of the same deck:
+
+- 香港理工大学生物制药企业发展与商业化理学硕士课程讲师、客座副教授
+- 香港浸会大学硕士课程（影响力投资）讲师、客座副教授
+- 深圳创投协会、投资分析师VCA实战培训导师
+- 香港科技园加速器计划及ELITE计划评审委员
+- 香港大学及香港理工大学客座培训导师
+- 香港大学医学院技术转移中心专家小组成员及导师
+- 香港工业总会医疗工程及创新委员会执行委员会委员
+- 京津冀国家技术创新中心 颠覆性技术项目论证评审专家
+- RAISe+计划（香港大学、香港科技大学等）评审委员
+- 香港大学天使投资网络创始委员会成员
+- TSSSU+计划（香港大学、香港科技大学、香港中文大学、香港理工大学、香港浸会大学、香港城市大学）评审委员
+- 香港理工大学PolyVentures投资委员会顾问及评审委员
+- 新加坡国立大学BLOCK71常驻创业导师及独立顾问
+- 香港科技大学及香港中文大学（深圳研究院）常驻创业导师
+
+## Pages
+
+- English home: https://lifoventure.vc/
+- Chinese home: https://lifoventure.vc/zh/
 - Sitemap: https://lifoventure.vc/sitemap.xml
+- Full article list: https://lifoventure.vc/llms-full.txt
 
-## Selected press coverage
+The home pages include the LinkedIn notes and all 190 articles of 李佛创投笔记 in the HTML itself. Five catalogue entries are shown without a link because they are marked 链接待补. Catalogue compiled 5 December 2026, covering 9 February 2026 through 27 November 2026.
 
-- The Manila Times (Nov 2026): PH startups need more funding, regional links — roundtable interview at Cyberport Venture & Capital Forum 2026 — https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027
-- Hong Kong Baptist University (Nov 2026): HKBU launches two flagship entrepreneurship funds — https://www.hkbu.edu.hk/en/whats-new/press-release/2026/1124-hkbu-launches-two-flagship-entrepreneurship-funds-to-propel-startup-growth-and-accelerate-the-translation-of-cutting-edge-research.html
+## Selected press
+
+- Hong Kong Baptist University (24 Nov 2026): HKBU launches two flagship entrepreneurship funds, including the Gobi–HKBU Venture Fund — https://www.hkbu.edu.hk/en/whats-new/press-release/2026/1124-hkbu-launches-two-flagship-entrepreneurship-funds-to-propel-startup-growth-and-accelerate-the-translation-of-cutting-edge-research.html
+- The University of Hong Kong (24 Mar 2026): Gobi–HKU Fund I first close — https://hku.hk/press/c_news_detail_29006.html
+- Dealroom (13 Nov 2026): Gobi Partners leads Series B for Yicura BioMed — https://dealroom.co/news/172477-gobi-partners-leads-series-b-for-hiv-vaccine-developer-yicura-biomed/
+- Sin Chew Daily (13 Nov 2026): Yicura BioMed Series B first closing, led by Gobi Partners — https://www.sinchew.com.my/news/20261113/mysinchew/8069843
+- The Manila Times (15 Nov 2026): PH startups need more funding, regional links — https://www.manilatimes.net/2026/11/15/business/sunday-business-it/ph-startups-need-more-funding-regional-links/2470027
 - Tech in Asia (Nov 2026): After missing China's LLM wave, Gobi backs university labs — https://www.techinasia.com/product-picking-approach-digital-wealth/next
-- 腾讯新闻 (Jul 2026): X-Day 西丽湖路演社香港科创专场 panel — https://news.qq.com/rain/a/20260703A076CE00
-- 動脈网 VCBeat (Jun 2026): 专访Gobi-RIF基金 — https://caifuhao.eastmoney.com/news/20260608080756415423740
-- 凤凰网财经 (May 2026): 地缘因素成企业出海阻碍 风投机构需陪伴企业共渡难关 — https://finance.ifeng.com/c/8tTQE5R5QbW
-- 動脈网 VCBeat Health (Apr 2026): 专访戈壁–港大基金 I — https://www.vbdata.cn/1519072786
-- 港大经管学院校友会 (Apr 2026): HKU × Pepperdine trans-Pacific dialogue panel — https://bsalumni.hkubs.hku.hk/zh-hans/news_events/Event_Pepperdine_20260424
-- DealStreetAsia (Mar 2026): HKU, Gobi debut $30.6m joint fund — https://www.dealstreetasia.com/stories/hku-gobi-joint-venture-fund-476898
-- South China Morning Post (Mar 2026): HKIC, Gobi Partners and HKU team up — https://www.scmp.com/business/banking-finance/article/3347689/hkic-gobi-partners-and-hku-team-fund-backing-university-research-start-ups
-- DealStreetAsia (Oct 2025): HKUST, Gobi launch early stage-focused venture fund — https://www.dealstreetasia.com/stories/hkust-gobi-launch-new-venture-fund-459809
-- DealStreetAsia (Sep 2025): HK university licensing & biotech, featuring Fred Li — https://www.dealstreetasia.com/stories/hk-university-licensing-biotech-455013
-- RTHK 香港電台 (Jun 2025): 《一桶金》投資月論壇 AI panel — https://news.rthk.hk/rthk/ch/news-programmes/this-episode.htm?cmsid=100&episode_id=1028973
-- 中通社 China News Service (May 2025): 香港期望成为耐心资本的「深科技」试验场 — https://www.hkna.com/c/2025/0523/7496.shtml
-- DealStreetAsia (Dec 2023): HK's universities to play a more active role in backing startups, says Fred Li — https://www.dealstreetasia.com/stories/hk-universities-to-back-startups-374586
-
-## Writing / 李佛创投笔记
-
-The Writing section leads with the HKU, HKUST and HKBU fund pieces and three signature essays (the syndicated farmer-VC interview, the university-venture playbook, and the “why universities do VC” argument), then lists all 190 articles, filterable by series. Five catalogue entries are shown without a link because they are marked 链接待补. Catalogue compiled 5 December 2026.
-
-## Latest writing / 近期文章 (updated Dec 5, 2026)
-
-WeChat (李佛创投笔记):
-- 一个VC投资人的农夫哲学：戈壁创投如何在香港高校播下硬科技的种子？ — Nov 27, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485923&idx=1&sn=e669e3178344bef06c3367b48156750e&chksm=f51d6355c26aea43031b0873eeaff1009f318948d82f3f324d627e635bab88741cc7546cb31b#rd
-- 我的教育狂执（三）：投资里的“治国平天下” — Nov 26, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485918&idx=1&sn=66ca71c5bd0fc99eb5c8c88a2b45e8ee&chksm=f51d6368c26aea7e905f7c798cacd674012d1466296185e982b6f690232fc091dcddafdac5b3#rd
-- 浸大七十周年，我们和浸大的第一只联名基金成立了 — Nov 24, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485897&idx=1&sn=141eb432c9e2a7b863c49f24ab17c657&chksm=f51d637fc26aea69b055f214ea928d8a96d24f6d33e3a30b32c07fed60f88199570d1b013320#rd
-- 聊聊到底啥是「技术转移」 — Nov 23, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485808&idx=1&sn=c2b0f521ee123c723aaa5cd8781a23eb&chksm=f51d63c6c26aead01a5eac64938806fd5ed52fbc369d4e5ce01914d805020f7af0d097bbd774#rd
-- 香港不只想做国际金融中心了：未来五年，它要把资本变成产业 — Nov 21, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485800&idx=1&sn=d4f6fd5608cb5b4d2233e714dfe9d694&chksm=f51d63dec26aeac86e79adec2fa945a417d9aedd7db9fa139bc652fcdc55272398c78724ba56#rd
-- 聊聊全球钱紧趋势下的香港定位 — Nov 20, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485798&idx=1&sn=ceb821a80d571e3bae6e66e60d605626&chksm=f51d63d0c26aeac6ebb71ba30fab6a6fc77e9c7f14ed67900bcdf1fcfac3f1ecfdde21822247#rd
-- AI4S制药这么火，但真正值钱的到底是什么？ — Nov 13, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485786&idx=1&sn=ae8053b57cf20058afd96e9135ef8c4b&chksm=f51d63ecc26aeafa413d200a3747afaec3a961f11b5860560a03de562d6c6d4e12df8987c419#rd
-- 楠得真心话 x 李佛访谈稿：让科研走出实验室 — Nov 09, 2026 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485775&idx=1&sn=6b38957556fd138a468907ce55b19ede&chksm=f51d63f9c26aeaefad7c6c58e3e92871b6b1b5342a12cf3987a1b8fd8110353bdb0bd7c9c5ee#rd
-
-LinkedIn:
-- 3 tasks I give #interns after they get converted to full-time at our #VC firm — Episode 2 of the 野路子 video series. Communication, execution, and breakthrough — the abilities that turn 'competent' into 'irreplaceable'. — Sep 11, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
-- Is there actually an AI bubble? Reflections from a Hong Kong deep-tech X-Day session — pulling together the data I have been tracking, plus Wall Street analyst blogs. Hype amplifies emotion. Data anchors judgment. — Sep 10, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
-- Another 野路子 — Episode 3. Practical notes on building a network that actually works: events, meeting people, and being the one others want to see again. Plus Gobi Partners' autumn/winter internship programme in the Greater Bay Area. — Sep 08, 2026 — https://www.linkedin.com/in/fredkli/recent-activity/
+- 凤凰网财经 (May 2026): 戈壁创投李冠乐：地缘因素成企业出海阻碍，风投机构需陪伴企业共渡难关 — https://finance.ifeng.com/c/8tTQE5R5QbW
+- 动脉网 VCBeat (Apr 2026): 专访戈壁–港大基金 I — https://www.vbdata.cn/1519072786
+- DealStreetAsia (Sep 2025): HK’s rigid university licensing is holding back its biotech startups — https://www.dealstreetasia.com/stories/hk-university-licensing-biotech-455013
+- DealStreetAsia (Dec 2023): HK’s universities to play a more active role in backing startups — https://www.dealstreetasia.com/stories/hk-universities-to-back-startups-374586
