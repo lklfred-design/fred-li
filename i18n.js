@@ -5,6 +5,8 @@
    海银国际 (finews.asia), 生物医药研发及产业化理学硕士 (PolyU programme),
    香港大专商学生联会 (hk01/HKFBS). Unverified names kept in original English. */
 (function () {
+  /* Chinese copy is the real page at /zh/. Do not rewrite the HTML from this dictionary. */
+  return;
   var META = {
     en: {
       htmlLang: 'en',

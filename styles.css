@@ -693,7 +693,7 @@ html:not([data-theme="light"]) .card-cover-veil{background:linear-gradient(180de
 @media(max-width:760px){.appointments-grid{grid-template-columns:1fr}}
 
 /* ===== Language toggle ===== */
-.lang-toggle{display:inline-flex;align-items:center;justify-content:center;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:700;background:transparent;color:var(--aqua-light);border:1px solid rgba(168,216,232,.45);cursor:pointer;font-family:var(--cn),'Plus Jakarta Sans',sans-serif;letter-spacing:.08em;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.lang-toggle{display:inline-flex;align-items:center;justify-content:center;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:700;background:transparent;color:var(--aqua-light);border:1px solid rgba(168,216,232,.45);cursor:pointer;font-family:var(--cn),'Plus Jakarta Sans',sans-serif;letter-spacing:.08em;white-space:nowrap;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
 .lang-toggle:hover{background:var(--aqua);color:var(--navy-solid);border-color:var(--aqua)}
 .lang-toggle:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
 @media (max-width:860px){

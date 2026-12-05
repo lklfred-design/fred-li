@@ -1,0 +1,321 @@
+# 李佛 Fred Li · 李佛创投笔记
+
+> Last updated: 5 December 2026
+> Canonical: https://lifoventure.vc/
+> Chinese page: https://lifoventure.vc/zh/
+> Short file: https://lifoventure.vc/llms.txt
+
+This file is the longer, crawler-readable companion to llms.txt. Facts below follow the Fred Li biography deck extracted on 5 December 2026, plus the press pages cited inline. English and Chinese appointment lists are not translations of each other; each list uses that language’s wording from the deck.
+
+## Name
+
+- Display name: Fred Li / 李佛
+- Legal name: 李冠乐 / 李冠樂 / Li Koon Lok
+- Publication: 李佛创投笔记 (Li Fo Venture Notes), WeChat. The deck also lists 小红书 #李佛创投笔记.
+- LinkedIn: https://www.linkedin.com/in/fredkli
+
+## Role and experience
+
+- English role: Managing Director, Head of University Ventures, Gobi Partners (https://www.gobi.vc).
+- Chinese role, from the biography deck: 董事总经理及大学创科总经理.
+- Experience, from the deck: over 15 years / 逾15年 in private-market transactions, management operations and turnarounds, as a deal maker and a former General Manager.
+- Education: BBA in Accounting and Finance, The University of Hong Kong; MSc in Biotechnology, Hong Kong University of Science and Technology.
+- Credentials in the deck: HKICPA CPA; Certified ESG Analyst (CESGA).
+- Career in the deck: restructuring advisory at Deloitte; Senior Associate, Ocean Equity Partners (MFO) / 灏信资本资深投资经理; Vice President, CITIC CLSA Capital Partners / 中信里昂资本副总裁; Executive Director, Hywin International / 海银国际执行董事; Group General Manager, Gaia Group (about 1,000 people).
+- Focus in the deck: university spin-offs, healthcare and biotechnology, AI+, greentech / 高校技术转化、医疗和生物科技、绿色科技、企业解决方案.
+
+## PolyU
+
+- Official English title: Adjunct Associate Professor, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU.
+- Course role, kept as well: Lead Lecturer, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU.
+- Official Chinese, one line from the deck: 香港理工大学生物制药企业发展与商业化理学硕士课程讲师、客座副教授.
+- The English PolyU title keeps the word Associate: Adjunct Associate Professor.
+
+## English appointments (biography deck, 5 December 2026, plus the Lead Lecturer course role)
+
+- Adjunct Associate Professor, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU
+- Lead Lecturer, MSc of Biopharmaceutical Company Development and Commercialisation, PolyU
+- Lecturer, ECON7120 Global Sustainable Investing & ESG Integration in Business for MScBM, HKBU
+- Lecturer, Executive MBA (Business + Communication in the AI Age) Programme, HKBU
+- Senior Technology Transfer Specialist (高级职业技术经理人)
+- Lecturer, SZVCA VC Analyst Programme Trainer
+- HKSTP Vetting Panel of the Acceleration Programme and ELITE Programme
+- Guest Trainer, HKU, HKUST, CUHK, POLYU, HKBU, CITYU, MTR Corp, GUIDE GBA
+- Vetting Panel, TSSSU & RAISe+ (HKU, HKUST, PolyU, HKBU, etc.)
+- Founding Organising Committee & Chair of Angel Investment Committee, HKU Super Angel Network (HKU SAN)
+- Expert Panel & Mentor, HKUMed Technology Transfer Unit
+- Executive Committee Member, Federation of Hong Kong Industries (FHKI) Medical Engineering & Innovation Council
+- Review Expert, Disruptive Technology Projects Evaluation, Jingjinji National Center of Technology Innovation (京津冀国家技术创新中心)
+- Advisory Committee to EIF IC Panel, PolyVentures, PolyU
+- Task Force on the Review of Graduate Attributes for RPg Students, HKBU
+- Regular Start-up Mentor and Independent Consultant, BLOCK71, NUS
+
+## Chinese appointments (biography deck, simplified Chinese)
+
+- 香港理工大学生物制药企业发展与商业化理学硕士课程讲师、客座副教授
+- 香港浸会大学硕士课程（影响力投资）讲师、客座副教授
+- 深圳创投协会、投资分析师VCA实战培训导师
+- 香港科技园加速器计划及ELITE计划评审委员
+- 香港大学及香港理工大学客座培训导师
+- 香港大学医学院技术转移中心专家小组成员及导师
+- 香港工业总会医疗工程及创新委员会执行委员会委员
+- 京津冀国家技术创新中心 颠覆性技术项目论证评审专家
+- RAISe+计划（香港大学、香港科技大学等）评审委员
+- 香港大学天使投资网络创始委员会成员
+- TSSSU+计划（香港大学、香港科技大学、香港中文大学、香港理工大学、香港浸会大学、香港城市大学）评审委员
+- 香港理工大学PolyVentures投资委员会顾问及评审委员
+- 新加坡国立大学BLOCK71常驻创业导师及独立顾问
+- 香港科技大学及香港中文大学（深圳研究院）常驻创业导师
+
+## University venture funds
+
+- Gobi–HKU Fund I（戈壁–港大基金 I）, with The University of Hong Kong. HKU press release, 24 March 2026: https://hku.hk/press/c_news_detail_29006.html
+- Gobi-Redbird Innovation Fund, with HKUST. Named on this site from prior coverage; this file does not attach a new HKUST institutional URL.
+- Gobi–HKBU Venture Fund. Hong Kong Baptist University launched it in partnership with Gobi Partners, supported by the Hong Kong Investment Corporation Limited. Press release, 24 November 2026: https://www.hkbu.edu.hk/en/whats-new/press-release/2026/1124-hkbu-launches-two-flagship-entrepreneurship-funds-to-propel-startup-growth-and-accelerate-the-translation-of-cutting-edge-research.html
+- The same HKBU release names Fred Li, Managing Director and Head of University Ventures at Gobi Partners, as a panelist on “From Vision to Venture” at HKBU Capital Connect.
+
+## Yicura BioMed Series B (firm news)
+
+Gobi Partners led the first closing of Yicura BioMed’s Series B, announced 13 November 2026. The round size was not disclosed.
+- Dealroom: https://dealroom.co/news/172477-gobi-partners-leads-series-b-for-hiv-vaccine-developer-yicura-biomed/
+- Sin Chew Daily, carrying the company announcement: https://www.sinchew.com.my/news/20261113/mysinchew/8069843
+Both quote Fred Li, Managing Director and Head of University Ventures at Gobi Partners, saying the firm was pleased to lead the financing. Record this as Gobi Partners news.
+
+## Article archive
+
+All 190 pieces of 李佛创投笔记 from the catalogue dated 5 December 2026 (9 February 2026 through 27 November 2026). Five entries have no URL because the catalogue marks them 链接待补.
+
+### VC日报 / VC Daily (103)
+
+记录真实的VC生活，解读鲜活的创投讯息。 Day-to-day notes from a working VC, and the news around them.
+
+- 2026-11-26 我的教育狂执（三）：投资里的“治国平天下” — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485918&idx=1&sn=66ca71c5bd0fc99eb5c8c88a2b45e8ee&chksm=f51d6368c26aea7e905f7c798cacd674012d1466296185e982b6f690232fc091dcddafdac5b3#rd
+- 2026-11-24 浸大七十周年，我们和浸大的第一只联名基金成立了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485897&idx=1&sn=141eb432c9e2a7b863c49f24ab17c657&chksm=f51d637fc26aea69b055f214ea928d8a96d24f6d33e3a30b32c07fed60f88199570d1b013320#rd
+- 2026-11-23 聊聊到底啥是「技术转移」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485808&idx=1&sn=c2b0f521ee123c723aaa5cd8781a23eb&chksm=f51d63c6c26aead01a5eac64938806fd5ed52fbc369d4e5ce01914d805020f7af0d097bbd774#rd
+- 2026-10-21 港大创新节：来的人越来越多，3个关键字值得说说 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485682&idx=1&sn=a4c60b94fbeb171db1d35311de790f96&chksm=f51d6244c26aeb52629ec56b7384361d640a5bfe650341cc183a4a4b370906e3a535ba2dc9ae#rd
+- 2026-10-17 “你跟我接触的投资人很不同” — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485664&idx=1&sn=5e42dac4209276d6ce07824b37cd6298&chksm=f51d6256c26aeb40778e93879704de769efca089e8b9bfe8cb14e82e9778715d75799067a133#rd
+- 2026-10-16 香港科技大学再创一支先例基金 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485652&idx=1&sn=e50d73b87f5e9a5585d95a56735f2053&chksm=f51d6262c26aeb7449aa8cb6ee750a55f3674b45c28ff54c84bb4b3d23f71e4727ea7d5c3d0b#rd
+- 2026-10-12 港大早把投资心法写进了校训 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485637&idx=1&sn=62b658996ae3274a2bd9bfac7e32e587&chksm=f51d6273c26aeb654f5f8f4c3852902fb667ad4c92fb2eb48e4d7460b30898dd891385a4aab0#rd
+- 2026-10-10 珍惜那个愿意捶打你的人 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485621&idx=1&sn=9dac832512748f5de1147322c46da386&chksm=f51d6203c26aeb15c1792b2bbd0d4e24fa4f58980a0800b69cbc65a7c851baee13a228f45ac1#rd
+- 2026-10-02 创投一线战狼论｜我的教育狂执（二）：港大篇 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485595&idx=1&sn=0ce480741944d75c641b89ddd8e2d42f&chksm=f51d622dc26aeb3baaf38a397fc3913337b7b2c5ae4134f042e588cfc5f62ec3ecd03cd588d9#rd
+- 2026-09-21 香港浸会大学教学手记：关于教育，我的三个狂执 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485536&idx=1&sn=61141b4baf03996d8243cdd30e36e59a&chksm=f51d62d6c26aebc0afda3e6d6798d9c976e717f0283ab4ce73d2e6a82f3b516c8d851eb1057d#rd
+- 2026-09-19 创投行记｜一群人因为文字，留在了西安（送中秋福利） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485516&idx=1&sn=0ea6c864b359e7940b60c726a9b0454f&chksm=f51d62fac26aebec2eadbdb74f9f046b6aa5cdb7f53826daac2f833e967ac1a76396e5845369#rd
+- 2026-09-16 听完郭毅可院士分享，我看到了香港发力AI的格局 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485487&idx=1&sn=f9193792f2dc0c7cad9f5a9965ca3254&chksm=f51d6299c26aeb8f2a02e334a2507b0b394c9a59b1db8820c5cdb00158d16708008e767ac64a#rd
+- 2026-09-10 如何看懂投资人的真实需求 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485451&idx=1&sn=01c05ceec71da37e0ebcf6ccfcc6ca50&chksm=f51d62bdc26aebab758434c0795f76fcf20692be4934434ccfa037427f6debb5710f77ec88a0#rd
+- 2026-09-04 2026年盛夏过去，我们成了初代同事 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485363&idx=1&sn=8f81f85603f2e0adf33f9f3bde588f60&chksm=f51d6d05c26ae413fb45e765946f89808b04c8ee36f7f00f894ea8f87bbbf2eba84f3a3dc6aa#rd
+- 2026-09-01 儒雅科技，将会崛起 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485326&idx=1&sn=29c475063176cf3c7a31da3c195b06a9&chksm=f51d6d38c26ae42e32a0604fd4930cbf75c6d810788f1bf115d7a887a75be3dfb267817bee49#rd
+- 2026-08-30 开源我们做大学创投的秘诀 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485291&idx=1&sn=7f7ab285378461896decd40508131d70&chksm=f51d6dddc26ae4cb347cf3f8a271d02b98dc54a185654ed6a94ca3865506f005105e0f936c77#rd
+- 2026-08-16 一线VC投资人的「成狗」哲学 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485212&idx=1&sn=b242240aa146d97921339fd99b6f2725&chksm=f51d6daac26ae4bc07a410aea7e2ec813be30c0b3b4828cc5facf54038e040cb512222927afa#rd
+- 2026-08-14 首位港藉百花影后卫诗雅，嘴伤和孤独剪影的背后 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485186&idx=1&sn=422d8635e74973f3f8f11cb23ed90477&chksm=f51d6db4c26ae4a25687bd9bf69e3b9a76d20fef16c4d771f74e8d668149fba9e7b36eaddba8#rd
+- 2026-08-13 VC怎么看｜胖东来为什么选择关店 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485174&idx=1&sn=33acc93f351e25849755cc665c5d540b&chksm=f51d6c40c26ae556929e0c068fa541cb92c5e03e16b6441a9bd1c5b39dcbcfc4c0c3378bb439#rd
+- 2026-08-09 财务注意：DeepSeek涨价，如何算清AI这笔账，必须要重视了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485164&idx=1&sn=036ae79cfe63ad0e80d7e814b829ea0d&chksm=f51d6c5ac26ae54c347bb20ba687deadd128fc2876ee956c9d3b6e965603f2875bb8b7df7b3b#rd
+- 2026-08-05 该死的投资人，你在哪里？我会找到你的。 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485139&idx=1&sn=f7e0ed36d613c6abd411cb16a5bd3997&chksm=f51d6c65c26ae573ee77ad10febcabcceb506ada05e0712fef4d5fd3146b8b13e309f0f90e13#rd
+- 2026-08-04 VC只投大格局 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485133&idx=1&sn=636bdfc9f6bc0fdce1a6a56bbfed4f67&chksm=f51d6c7bc26ae56dc7076824d412206d4188ee2ad781e2e81b6568173a6f126b74eb7804c3f0#rd
+- 2026-08-02 GP挤爆香港，但热闹和留下来是两回事 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485120&idx=1&sn=cc141dad88f4015dc6d35967603d1311&chksm=f51d6c76c26ae56056d085beb3016504f2b361cf198c7ee05f596e73a1b27a94d450b5c0684e#rd
+- 2026-07-28 实验室里赢了，为什么到了工厂就输了？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485088&idx=1&sn=5ac4660c2533d79f5d24d59dee3da70d&chksm=f51d6c16c26ae500c4bf57020935404db121d07c16f3bb126204c81e074c5e24340f9f44784d#rd
+- 2026-07-25 梅西投了李飞飞，不过这很正常 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485082&idx=1&sn=54daf64c40252bd49d344255a831ea89&chksm=f51d6c2cc26ae53aa3b3ce7164b4f8f81e1f8775aeaf56edbb819cbeaf3f2d845bcde6908f89#rd
+- 2026-07-24 AI时代，你唯一抄不走的，是我的taste — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485075&idx=1&sn=81f4046952d9a04e3ea5f30581b9a837&chksm=f51d6c25c26ae5338958f13f144f252369af4a4d7e9116d51026c7b490ade9014bfd1a3f55af#rd
+- 2026-07-20 WAIC大会最后一天，在上海某澡堂看世界杯决赛是种什么体验 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485035&idx=1&sn=0b1b033fe8647534c6b3d066bedb2961&chksm=f51d6cddc26ae5cb8c28f0ab968023c8591bf77079e2ae68ce4d0548cae65e1f073a1830bc46#rd
+- 2026-07-15 VC日报 No.75 | 世界杯背后的经济账；清华五道口紫荆计划首期开班 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485019&idx=1&sn=08d99854a17640ab07f481eea244f4ba&chksm=f51d6cedc26ae5fbfbfcfd967411468118c74c70201e830f17ec7cbc0f92414a7dce0d5d9688#rd
+- 2026-07-11 我在香港LEAP大会做评审：拆解中东资本与东亚技术的“双向奔赴” — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484993&idx=1&sn=4c4c30a83e3c868745f3a22cfa2c0cd5&chksm=f51d6cf7c26ae5e167c93c31c690933f3604e23a3dd05ecf4295b4f0083863446dbc718eedea#rd
+- 2026-07-03 科创不等同于AI — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484920&idx=1&sn=9b6174209d7d60587598b3f243a49cec&chksm=f51d6f4ec26ae6581dd5e71a3d58238ce58e95bdf4b41717e6069221ce63eb07856c0f276b25#rd
+- 2026-07-02 香港回归29年，这一代创业者默认配置不一样了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484909&idx=1&sn=106de45d3bf60fece4217c0c5e72ebe8&chksm=f51d6f5bc26ae64d3b3e17bbbe9f571248c715f14b8018d0f8298705f855c80cadc9a044169e#rd
+- 2026-06-30 DeepMind：AGI后还有ASI。一切才刚开始 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484903&idx=1&sn=565b6c4cd5325c6efa01dd6e6538ded4&chksm=f51d6f51c26ae647f86f7bca59cc922fd2c00eead51532033238bc4269dfa55b8160250189a6#rd
+- 2026-06-27 格式塔，一家具有 Research Taste 的初创公司。 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484879&idx=1&sn=f8cc57b9a24c6c0154133ec066b34256&chksm=f51d6f79c26ae66fdfbeea754c30fb06b3923801fec569d39f6ef8094aac49d741f749eec370#rd
+- 2026-06-26 港理大亮剑，50+投资人集结 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484851&idx=1&sn=56b30ed73735db342a97de769e05062c&chksm=f51d6f05c26ae613238656ec20f2022d670d843042d38bb64c7f901d3125a1b404fc3252fcaa#rd
+- 2026-06-25 世界大学排名升至33，港科大的魅力到底在哪 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484839&idx=1&sn=0e1325e1a4cad762739a35ee3fbe3a72&chksm=f51d6f11c26ae60787f5adc713654f2d4f700484ab1351670ab7e1cd572b757f2e0d44271c72#rd
+- 2026-06-24 凌晨5点半，说句真心话，我们做得还不够好 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484823&idx=1&sn=0c4e64781d7825accbb97120e78e2152&chksm=f51d6f21c26ae637392283bec2dfebfe97a0e268ff0bc0b4a4b2136a5d5d6cb389ba7b75545a#rd
+- 2026-06-23 大加速时代，你有没有反思过，自己是不是太慢了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484817&idx=1&sn=1a997079af63591396931ca4d0a62e36&chksm=f51d6f27c26ae63180cb8b9d62a8ddb87385962e5389300ea8e5dfe541f0d46a7bd0cda971e4#rd
+- 2026-06-18 QS新一期世界大学排行榜出来了，聊聊港校排名持续上升的背后 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484802&idx=1&sn=24ef69810ebf8082eead05c021975415&chksm=f51d6f34c26ae622f17d91d04b66f6818eb93155d132c208218c984a1f6ca0e2028b985545e3#rd
+- 2026-06-14 硬科技角度看SpaceX的6点创投启示 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484774&idx=1&sn=890a377936adf5f46c42776e732868bb&chksm=f51d6fd0c26ae6c685fd467ac96e93b608cfe083fcc5cb871e7131fa666e328736fd60898c2a#rd
+- 2026-06-13 为什么最近资本都往深圳和香港跑？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484764&idx=1&sn=7b7605fc9fcb64395a0fdc675e29e83c&chksm=f51d6feac26ae6fc49d3ceb8b01cad18c7cf1a8d05ffda032ac0b3cfcf594ab606af2e1b24f6#rd
+- 2026-06-11 投资人成长心法：操千曲而后晓声，观千剑而后识器 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484722&idx=1&sn=19de0be5f70a66239489b93be1335ca6&chksm=f51d6f84c26ae69262d571d408fede7dfae4c0a4be560eda92a55f1fe3481afc87f347f74cad#rd
+- 2026-06-07 一脚踢出个“物理Exit”，深港创投活动有什么不同？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484712&idx=1&sn=174e85ae04c3cc9a0eb27268b2f7adb8&chksm=f51d6f9ec26ae68835ffb82b01ca75ccaedf669e41f77ccb969442b877f0f76f4c9bdc5ce2e9#rd
+- 2026-06-06 港大的创科，「RISE」起来 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484700&idx=1&sn=b81b5636990b14f7f04de608839d62c2&chksm=f51d6faac26ae6bc1978a9b8246af23224337744917b8a1aa444a62c7f8ef35509bbe60fa04a#rd
+- 2026-06-05 香港超过瑞士，成为全球最大跨境财富管理中心，然后呢？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484699&idx=1&sn=7173f1b62e5880a9db723734eb8ce8d3&chksm=f51d6fadc26ae6bb65f23f40a7f1728089f29e0ad543d08266002b596e29ed99a0b1550df7a1#rd
+- 2026-06-04 港科大「独角兽日」，大学创投打法的标杆活动 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484680&idx=1&sn=3916ed7292d7a9dc123ed8aba86a7fa1&chksm=f51d6fbec26ae6a81a51814013fe6f18068c024f9d2921af7893eda3f05405c8200bc9769357#rd
+- 2026-06-01 半年两个「第一次」，中国脑机接口离万亿产业还有多远？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484662&idx=1&sn=92075b64c4ff35fdc0fc7a627d85905c&chksm=f51d6e40c26ae756c786c03562d6aca3fcc9d5ce34df0c4fbf30447219ef6a68368f395aa6f0#rd
+- 2026-05-31 讲者与听众，都别走过场 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484656&idx=1&sn=5ab8f5fae7bf4952d4331c642292d7d9&chksm=f51d6e46c26ae75028bf571ff51f1d560960b6c10bf142734cbafdf517e9cfee206078198426#rd
+- 2026-05-30 送别那程，与重读Anthropic《创始人手册》 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484649&idx=1&sn=17f11ec95994821e69cea70020e20565&chksm=f51d6e5fc26ae749379938b59d2a0c9bb3ef8b817c2e05524d82a520e0c15a0ea1684a1d34ce#rd
+- 2026-05-29 港大医学院的兰花，和艾滋病药的先锋 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484643&idx=1&sn=cab9f38c59204697ef2a629027847231&chksm=f51d6e55c26ae74350783ff6751c060bb9751c70ddc593e42f78c8bf5d67aad976a82a0ed050#rd
+- 2026-05-28 耐心资本，与华为韬定律的23年 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484634&idx=1&sn=bee18d9fa22f4d3bc6e352c9c2b3be1f&chksm=f51d6e6cc26ae77abf2a1e9bfd79446ae7afcd8fbbb88bae78ab5a378124af128c988864eb43#rd
+- 2026-05-24 这个周末，没人慢下来 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484611&idx=1&sn=f7bed9ae2dafcdaa8a2ac65c2e0512fb&chksm=f51d6e75c26ae76399071b4e39be98ad3231acc2df1ab493780c18714bdc51286bad6539d141#rd
+- 2026-05-23 大湾区真正的奢侈，是永远有Plan B — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484592&idx=1&sn=6f5c8c451cd8f337075fb00ab924312f&chksm=f51d6e06c26ae710f4235a4eb7e6ca3ac1c173eddc69adc95ad2a6706bfe2c36db493a306148#rd
+- 2026-05-23 Deepseek，霸气领投自己 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484602&idx=1&sn=97cb3a47a2a0ced295e9f3f987fef141&chksm=f51d6e0cc26ae71a1e7948bcc2a04c31d3afab304b00a46722ab82ac54185f351d8b80840d79#rd
+- 2026-05-21 未来医疗医药100强大会，我的核心三句话 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484576&idx=1&sn=8e5fd9e445a25bd64a2a1e4eb544fffe&chksm=f51d6e16c26ae700decb364fb9690fd5adb2961a014e0ef7afefc45fa8f88816ca4cb4cbdbcc#rd
+- 2026-05-18 ESG从来就不是风口，也从来就不该热 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484561&idx=1&sn=aa9ed263a7dc8a92c593a6cfc410ff65&chksm=f51d6e27c26ae731ccd779f8cca4438ba66a1133231f9e51204d6cbb3e8e8fe35cedd52e4d7d#rd
+- 2026-05-17 未来10年，这五个领域要爆发（下） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484553&idx=1&sn=21d7c4996e46dddc90d7589a42a559f6&chksm=f51d6e3fc26ae729754c3d9e0a4cd0d9f198d5fea6658435bc641e750f4102058d93b65794ea#rd
+- 2026-05-16 木头姐: 未来10年，这五个领域要爆发（上） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484543&idx=1&sn=8a27a8dc2281b3b27f74de75bc582157&chksm=f51d6ec9c26ae7df671e5f0ee66d9a2d6c3ef120dc4b1b0cf77403883a52708a77a8f2b91223#rd
+- 2026-05-15 看懂了中美博弈，才会明白成年人社交的真相 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484531&idx=1&sn=31e6039f639ec7c41a5f5786b85a757f&chksm=f51d6ec5c26ae7d344f8a6f8f2d0a3a26c8ada994da3db6c094d02eb1da961328b4e67576718#rd
+- 2026-05-14 Metis首日翻倍，为什么AI制药公司爱去香港敲钟 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484522&idx=1&sn=5c701421dfda99aa6683b385028d5cf6&chksm=f51d6edcc26ae7cad0e9b6a4d3b1a31d591bdda2db43190acf10fa668a97999d2117b8b4a4a2#rd
+- 2026-05-12 陪伴一家硬科技公司“上太空”是什么体验？ 天舟十号实录 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484517&idx=1&sn=0e582c30e440b72a6a693a3cf62c452d&chksm=f51d6ed3c26ae7c5edbcac1d131738228a5376674942db94f573a25b7a85df1aca71c6a9527a#rd
+- 2026-05-10 投资女性不是做慈善。 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484494&idx=1&sn=016345d1e07c1cdcd0fb9b99cdb70af8&chksm=f51d6ef8c26ae7ee9b6aed61b6ec2e6477539bcea3b5d9920309da79d6caebc061b38c4ec250#rd
+- 2026-05-09 一杯Espresso Martini：AI狂潮里，VC的微醺与清醒 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484472&idx=1&sn=37d0d0d76cbbcb6bd03c89a7e36a12ff&chksm=f51d6e8ec26ae7980b967fec1ef785e57c34979d2d198cbc903c67eaee7a23e97586a254be56#rd
+- 2026-05-07 为什么我不用ChatGPT — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484466&idx=1&sn=bfdb269f0f4f0794cbbc49f0c0090ae4&chksm=f51d6e84c26ae792eba0cb7a17064d5f36df481d1574687717c69d8384d8c1e8423ac1e2bed0#rd
+- 2026-05-07 00后吴宜泽斯诺克夺冠，九年地下室磨出了中国人的「气」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484461&idx=1&sn=e9e560af8f09bda0a60027fec197e812&chksm=f51d6e9bc26ae78d3909cf136bcc19fc11e30618b864efb7e68f46f018c3a4b19f813503bb1e#rd
+- 2026-05-05 奥马哈不追神话，立夏只问耕耘 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484454&idx=1&sn=3c55c4870b91f8b1988b8e3e80a28c42&chksm=f51d6e90c26ae786af094fc6f55a8b0f0338259d7a79a86888c0ee61ceb3f1bf490afee06171#rd
+- 2026-05-04 真正的大湾区时代，从一杯咖啡开始 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484436&idx=1&sn=00e3af400fcf94127ce79ad8d1b304ea&chksm=f51d6ea2c26ae7b42a26ad18309720c50a26874aa6e8bfb39a20e5dd7ab297be52b56a94788d#rd
+- 2026-05-04 从 ArcGIS 发布，到「词元」落地生根 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484443&idx=1&sn=4be56d460a0e7212f77100c1b8bf7205&chksm=f51d6eadc26ae7bb1e5acf63c9f68d71a41e37fd843df19cd123b0e14d1b47bb21ccb4d4be07#rd
+- 2026-05-01 在这个估值已经疯了的市场里，分享一些我的冷思考 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484416&idx=1&sn=dd83ce9509a026de6148388eb2322dca&chksm=f51d6eb6c26ae7a0146fcc76c4305aacf70dcd35949e8c410d46287a9a561f3d593379d79c05#rd
+- 2026-04-30 风会吹向每一个愿意跑起来的人 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484407&idx=1&sn=fe82436be6888552371e1cdb63ad33aa&chksm=f51d6941c26ae057a35e5d47d3b990a3969edb4a09c39a32b01ce66dc57a545e60a589449aa9#rd
+- 2026-04-29 Manus交易被否那天，我在一场股东会上 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484401&idx=1&sn=63869eaed4d7eee41194254cd14d2bbb&chksm=f51d6947c26ae0516994aafc236fd7621c260fa7e41f95e06fe8a0dec6baf71d7e56607425b8#rd
+- 2026-04-28 关于二手烟，很多人有两层无知 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484394&idx=1&sn=8c3ec323655dc4b2bef47b73786d5939&chksm=f51d695cc26ae04a65f9fd565febbf8551762395700e6af0e89077daf0632fc6772586f491df#rd
+- 2026-04-27 为什么钱越多，有些项目越融不着钱 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484387&idx=1&sn=9f0e1d6b000ca44cc1d20ea1364e7225&chksm=f51d6955c26ae043b34d80f9f5535e7e6258cc7f8a58b70acc944512ee97748aabc4a8b1e13b#rd
+- 2026-04-26 在99%的LED灯光包围中，一起找回身体所需的1%太阳光 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484382&idx=1&sn=03e3002734727ce910dd976e6377e315&chksm=f51d6968c26ae07e75b799abfb5d66b28732fb8a9cf132b735527a3fecfd9ed17fe1b20c5785#rd
+- 2026-04-25 何为「DeepSeek式创新」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484364&idx=1&sn=d20091e997845ef3100fb2caf3e117a3&chksm=f51d697ac26ae06cf06d6f82aee5f500fae747e40079750ef22f91379b18ce45c90e86fe0073#rd
+- 2026-04-24 最新公布：香港给了VC一个新LP — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484357&idx=1&sn=ac1049b3f944f2ce667c56c6fd45feba&chksm=f51d6973c26ae0652f2f1e86e87c93456666ed6a18f9ac70152448b37e5aa8c28339091ffd90#rd
+- 2026-04-23 投资人，现在有钱没啥用 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484350&idx=1&sn=a9d6dcfef1a951cc150728e4f7c1465b&chksm=f51d6908c26ae01ed26d789a17f575bb0e3d969fd20d55c079887b5305d19af91ac3c58c9450#rd
+- 2026-04-21 聊聊Apple换帅：做那个耐心传递火把的人 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484337&idx=1&sn=e68db49e523ebe882ccee84bc597a7c6&chksm=f51d6907c26ae011d591130c732c78b348f0b74469fa78301f452b2d53ec840453a8a14d2468#rd
+- 2026-04-17 从日式搬家想到了Harness — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484266&idx=1&sn=8c80f8a16c9b0db14d5579956832906a&chksm=f51d69dcc26ae0ca8c38a12a4ea2e07703829fbc6dccf36dc45002454ce79e45f0f1d0d48899#rd
+- 2026-04-16 AI开始装弱，灵魂问题被真正摆上台面 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484255&idx=1&sn=699c413df2f20b529c509e444e383420&chksm=f51d69e9c26ae0ff9469ee7020a93200f8b227bcc76e0cb0c9ef4c8b55d4c6adfb2ca6be4be0#rd
+- 2026-04-15 投资人的日常，就是跑成狗 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484232&idx=1&sn=6247743f7e37eda5575066e0ae681a0c&chksm=f51d69fec26ae0e80955828fab737d04d3664afc078dcbea60a40b6b089ee96b62359788df2a#rd
+- 2026-04-13 忙的另一个维度，是孤独 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484187&idx=1&sn=bdf42619c04b526174b9b943de365520&chksm=f51d69adc26ae0bbb3e4640be80691898511ce358a0acf33bccebeb631d13d052314abcd229c#rd
+- 2026-04-12 100万美金打造10亿独角兽，可能吗？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484179&idx=1&sn=51fd55356426ab3b417ee3bfc53cfa0e&chksm=f51d69a5c26ae0b3b954c7346ebd4fd9fff52e96ddb7ff1aac9e0d2e9258122c21b600ed1c81#rd
+- 2026-04-11 很多大事，开始的时候都不起眼 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484155&idx=1&sn=8bd8025944df99f1046fdb2d49918cb1&chksm=f51d684dc26ae15bbe0f70da3b264c1b803d1a46be27132c0df089488a21f0ed5c5477951f60#rd
+- 2026-04-10 SBTI，究竟啥类型适合创业？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484147&idx=1&sn=a00731775f24f24dcc9cf1ac5f917979&chksm=f51d6845c26ae15337f0b80ea1a14d37229b41ac456331a209769bd4ef3ed082f1bd75dff685#rd
+- 2026-04-09 这门课程，带我们走过了整个创投周期 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484128&idx=1&sn=f511d212d93a888a6c4e9f21a647ad06&chksm=f51d6856c26ae140e08852c5111692db1d01d7b8441579809440f3ba63904ce46b6d2c971020#rd
+- 2026-04-03 耐心资本的全球牌桌，香港坐上去了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484082&idx=1&sn=315ab0c2da8a0901cd95aec41163f67c&chksm=f51d6804c26ae112e1d2ee9c662de89e28c0f33f8b5f2b4be9e9a10c549ad260716821d3cb13#rd
+- 2026-04-02 AI时代的创投进化论 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484076&idx=1&sn=4024be32659b4fbecae583195daf32cc&chksm=f51d681ac26ae10c3a9b31cb5cac055fa9b215339fa197e6a775678c6c945fe362f6a633554f#rd
+- 2026-03-31 中国创新药出海，香港打出一张新牌 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484034&idx=1&sn=a2f3d1a1d9cb23140e692e40af068cba&chksm=f51d6834c26ae122c9d4dd8d310ceddf29ef98766cddbc76dd9cd932636a30bf2beb490f4f1f#rd
+- 2026-03-30 人生折腾得越多越划算 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484022&idx=1&sn=9b3a77ba018c1f679dac5fc9b0b87580&chksm=f51d68c0c26ae1d607fa9a2638a2d0fab0f8d8855b908a00c55baf706647c39cbeee90e59f64#rd
+- 2026-03-29 AI制药：礼来要收购英矽智能？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484011&idx=1&sn=db59b55c5dc342c1f505f7054686b9e5&chksm=f51d68ddc26ae1cbcec9ba07c86fb0112fe765ba544c16d61c69741d926fa657a343c511a25d#rd
+- 2026-03-28 让创投的归创投，招商的归招商 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484004&idx=1&sn=7c8e76b279d7967fd16543f608c291d6&chksm=f51d68d2c26ae1c4d9163609fc0960016e7ecb2896280eef62ada511cd214c366b4407599f97#rd
+- 2026-03-27 中国力拉满！最近外网有个词太火：Chinamaxxing — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483989&idx=1&sn=ec3fd7672d1945d956257057db90b5f7&chksm=f51d68e3c26ae1f53d57a032aaaadb42fd5692822b57c0cc8ed8b51f6476e9a738bb1a39ed77#rd
+- 2026-03-26 创新药企最不应该被低估的能力 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483980&idx=1&sn=4a1e00c2581c276295cf073629898eb8&chksm=f51d68fac26ae1ecfce901ced0fafb79044f1081c7ec19f1f2024e7f341bad916068fce093a4#rd
+- 2026-03-25 信息平权，张老师的法布施 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483971&idx=1&sn=00e84fd88a89783c72382cda5c3f487e&chksm=f51d68f5c26ae1e33e79469f7e0d79ed05be0c45b744df047b3c1f788479f36b8658c6e1c8f5#rd
+- 2026-03-24 香港大学联名风投基金落地了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483957&idx=1&sn=7666f7212c9d32b954dc627227b326db&chksm=f51d6883c26ae195868b4c033833892aff5c9d808cea360b961ece595cb80135211de3c50abb#rd
+- 2026-03-23 陈天桥给一个大四学生投了3000万 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483915&idx=1&sn=ca083f2ffcb198f854a275e274e14e6b&chksm=f51d68bdc26ae1ab5be7c94b48bdf434ee6d9d6da29160b67ba12f7417df4eab69b0d1aa573b#rd
+- 2026-03-22 AI制药的“第二春”来了，这次不一样 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483905&idx=1&sn=08241225551050bb9ca127212b6f179c&chksm=f51d68b7c26ae1a1edc72a21bee20aabe945831ab997fc4e72ecdc10f02f0b856fb36a97f3b6#rd
+- 2026-03-21 当AI开始“自证清白” — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483894&idx=1&sn=d64508a44a09f19e26131e5ddf789392&chksm=f51d6b40c26ae2566f2c7a72f2f74ae141cd4d94b94a9b9161f13906a827692f54db85bd9f78#rd
+- 2026-03-18 一人公司时代，什么能力最值钱 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483851&idx=1&sn=82cf957244db0512717c3a98cc85f150&chksm=f51d6b7dc26ae26b57023bb3c601366798e60f181c3772057f345946cfa1bd2f5caec29d794b#rd
+- 2026-03-17 当token成本从100块降到3块 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483845&idx=1&sn=95e45c8fc3e6099a243293d78e1ffa9a&chksm=f51d6b73c26ae26560a0be2867945de61e13af7398bfe5cacfd3f54aad46796a51ec852011e7#rd
+- 2026-03-16 把AI切成五层蛋糕，VC该吃哪一层？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483836&idx=1&sn=d460b38b8ca1812f2676abc9438c880a&chksm=f51d6b0ac26ae21c61c48826188f5fb84659219436dd6bc63f867a9aefe4ebb040fce7ef0f81#rd
+- 2026-03-15 脑机接口，已在路上 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483829&idx=1&sn=2a6015be62155075f4135dc2eba5cbb1&chksm=f51d6b03c26ae2151471230ed9f1b55f2d51c9fd594060b9339ce004d5aa8c395f8673ad4a4a#rd
+- 2026-03-15 耐心资本，正在向大学靠拢 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483822&idx=1&sn=637a49e62c85bfbc74eb65a59bf94c3b&chksm=f51d6b18c26ae20e938206ccf5343268d0164b455f8cebe4fc91200134c5a22312dd2ab301e6#rd
+
+### 产学研投深度解读 / University ventures (12)
+
+大学与资本、科研转化的一线解读。 Universities, capital, and research translation, from the field.
+
+- 2026-06-08 专访Gobi-RIF港科大基金：香港科创的“少林寺”，正在批量制造全球性硬科技 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484715&idx=1&sn=cd6f328c9bceca102970cd4eb69bc7db&chksm=f51d6f9dc26ae68baba5ff5eec1e74cd6c44a251eae735b0c16fc7e22e9efc3cbeab08c437d6#rd
+- 2026-05-11 公开我的深港国际技术经理人课程「个人学习总结」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484504&idx=1&sn=50e14c3e5bc0ada5c51f2ded06cf6d6e&chksm=f51d6eeec26ae7f8d76ab02b06ea4168cc94f578a9bcdf7742806ce7c3cd92677b83e0288c53#rd
+- 2026-05-10 全球首个艾滋病治疗性疫苗：ICVAX — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484486&idx=1&sn=ed264117a06042de6ee93a9becd48b34&chksm=f51d6ef0c26ae7e687893515142a179ed52b69aa2de50d97cfc346b6a07ebfaa95ca115c2d55#rd
+- 2026-05-02 写给资管家办的心里话：本地的钱，是时候回家看看了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484427&idx=1&sn=415e2e4787184c00e0d00eeaaeb57abe&chksm=f51d6ebdc26ae7ab198ed2910f7cd57cb6836a6ba306a3d260e4f6a8f85ef3841b4aefff6e8c#rd
+- 2026-04-22 专访，我就是一名VC界的农夫 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484343&idx=1&sn=a939affb0835a61e6f3832a4ed6edf84&chksm=f51d6901c26ae017e4f8fb50863fba43cfe2022ce3560dab68112d4c6becdb065aae00d7dc33#rd
+- 2026-04-20 百亿“产学研1+计划”，第3批结果解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484320&idx=1&sn=8bf8e9238010d371f9603406eb91fd9f&chksm=f51d6916c26ae000219316ca305e9f7e6dfc9ac7e5dae9c85f03db07ab7984c72d1750b920bf#rd
+- 2026-04-19 被VC拒了，却不知道原因？这十问你可能没答上来 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484293&idx=1&sn=6f55a47c40edcab0c947f83cac5d0ca0&chksm=f51d6933c26ae025927c0738278f42400cb98361b3546e70e10afb253f1943d093ce1ea2ae75#rd
+- 2026-04-18 维度之战：产学研投新时代的Playbook 3.0 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484278&idx=1&sn=9efef4110d44d7d1af7bd88c1dac254f&chksm=f51d69c0c26ae0d6132f7f43d268d4f808b42bbdc6357303ec85045a3ee9d66f3b8d93d69419#rd
+- 2026-04-08 从做不出发动机的博导说起 | 李佛深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484119&idx=1&sn=72908f11acfad41d54f0ef65cd594b77&chksm=f51d6861c26ae177be894022274035dac0a1978a6da6f335c6975e96445aa6c7b9fde081a2c9#rd
+- 2026-04-07 香港高校做VC，不是走得太前，只是回归本源 | 李佛深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484113&idx=1&sn=374ba8ab48c50e193e80c95bf7bae78a&chksm=f51d6867c26ae171c3337d8fb8d2c65b2b69262a72207d9e0eeff398429a8a8ed3c52ca2e3fe#rd
+- 2026-04-06 大学对创科的影响有多大 | 李佛深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484104&idx=1&sn=27841c3871a1203c68bd60eab82738fc&chksm=f51d687ec26ae168aa738cb2f2d80e9be4f869941d76e4ccacec5788714f5893826fabab62f5#rd
+- 2026-04-05 香港创科发展的血脉 | 李佛深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484098&idx=1&sn=d5bfe0805be317ee4d2d9f0b3ddeb71c&chksm=f51d6874c26ae1625024cdd9022c60053933ec9585f921e9ec46ec25db730bd1570a639895b1#rd
+
+### 转载精选 / Selected reposts (18)
+
+转载与合作的精选文章。 Pieces republished on the account, or written with partners.
+
+- 2026-11-27 一个VC投资人的农夫哲学：戈壁创投如何在香港高校播下硬科技的种子？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485923&idx=1&sn=e669e3178344bef06c3367b48156750e&chksm=f51d6355c26aea43031b0873eeaff1009f318948d82f3f324d627e635bab88741cc7546cb31b#rd
+- 2026-11-21 香港不只想做国际金融中心了：未来五年，它要把资本变成产业 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485800&idx=1&sn=d4f6fd5608cb5b4d2233e714dfe9d694&chksm=f51d63dec26aeac86e79adec2fa945a417d9aedd7db9fa139bc652fcdc55272398c78724ba56#rd
+- 2026-11-08 戈壁创投亮相CVCF2026，与香港数码港达成战略合作 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485764&idx=1&sn=0b451192209a431abeb6de83ddc63787&chksm=f51d63f2c26aeae4bd1a80250f9de0918c108c063c99cf3844e9e30f09f6d12c716d51502837#rd
+- 2026-10-11 喜讯 | 戈壁创投联合投资NIMO，AI眼镜终于迎来了掀桌子的人 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485628&idx=1&sn=2172983f0e5275001eb018671d65c33f&chksm=f51d620ac26aeb1c688ec4f57e612c87a47a2fc599b4600c5a5b7e4bbb03a10a415035fe79c7#rd
+- 2026-09-25 活动回顾｜戈壁创投与GUIDE率领科技代表团访问哈萨克斯坦及乌兹别克斯坦 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485566&idx=1&sn=569615454272e1627e6f8cbd0447b0fb&chksm=f51d62c8c26aebde943f3d2b6866f632f36d60dc195a1ba3ed07dcb0ed92c7c1f8540984848f#rd
+- 2026-09-09 西安与香港的量子纠缠：香港科学园首场"共创共投"峰会亲历记 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485430&idx=1&sn=07c7a7e01ead666c44bee643e4cbd686&chksm=f51d6d40c26ae45642fd60131ad2473ad1d78ecd141da153611727e9e824002c192ec3cfff78#rd
+- 2026-08-25 关于AIDD：为什么我越来越不相信「模型越大，药就做得越好」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485236&idx=1&sn=d8eabbfdb52eb8e9d1aa05532b15200e&chksm=f51d6d82c26ae49468a87e5b0b955392c102eec416e8a0f704f167f72c0e899f64dcf1abc1fd#rd
+- 2026-08-24 从香港、硅谷再到西安：大学科创生态的下一站，为什么是“科技商学院 × 大学创投”？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485231&idx=1&sn=71f67c5a0132a756d0934aa835d030e4&chksm=f51d6d99c26ae48faba5e08096acf453e642557df4a267304417edc6b429652e421695de74e6#rd
+- 2026-08-12 成熟企业如何孵化“第二曲线”？从海尔、海信、双童、时代新材的实践，提炼五种模式与四张路线图 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485168&idx=1&sn=189dc7a2b201edc96cb57d73a4455971&chksm=f51d6c46c26ae550d675f0764206e7e8f2ce2eb02b92a757482e0237a034f7e1bf10c70a2d09#rd
+- 2026-08-08 Yozma基金：1亿美元，撬动一个创业之国。 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485158&idx=1&sn=6c6b03ade3b830c1b0919a0ef37c5a55&chksm=f51d6c50c26ae54675580e50c44749b2f63bf0d41e812723ffb08bd867b8f14949ff252504e5#rd
+- 2026-07-18 2026 WAIC世界人工智能大会，20岁+的年轻人正在改变世界 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485021&idx=1&sn=654dc9b09a6b3d56491b3a6563ac5acf&chksm=f51d6cebc26ae5fdcbdab5e8489d8691047900d95882e3c5a21b206b87ad249baa78e6b7b614#rd
+- 2026-07-05 当Anthropic下场做AI for Science，初创公司还剩什么？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484930&idx=1&sn=c87721b92f28a43e91b0854d7afabf04&chksm=f51d6cb4c26ae5a2426778346d181dd3b1c05df0beada671243e789bee7d075d450ff233b448#rd
+- 2026-07-04 格式塔科技完成4.2亿元天使+轮融资，上海总部同步启用 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484925&idx=1&sn=d251c7b9bb200413e73711049d348401&chksm=f51d6f4bc26ae65dc03ecc42c551ebfe0f05b864e38d5761af59a085ccab4c2112af77e2be2e#rd
+- 2026-06-29 具身智能：港大教授李弘扬团队，做“通用全身具身大脑”，完成亿元级种子轮融资 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484893&idx=1&sn=7585c3bcdb4b9d8410b985a5f8fa750e&chksm=f51d6f6bc26ae67d04bf3aa3eb305eccb60ad8ec083781f49244b484d6432e03fc74bdc36ff6#rd
+- 2026-06-19 中国 VC，越来越像一门共识生意 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484804&idx=1&sn=b9a6b18167d062ac5b1e0479a7c689f3&chksm=f51d6f32c26ae624b1e0662ca4ff5690d8fd91d388b12990fbb65fffd59d38085629bdee790a#rd
+- 2026-06-16 十亿美元的盲点：全球最大未开发消费市场，为什么现在值得被重视了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484784&idx=1&sn=243f07c4d8b7d0494da5e1cc0dcc7d6a&chksm=f51d6fc6c26ae6d0bb8594b72f75094ec60432bdf3f30199d115cd1b7925ba614fa69d736488#rd
+- 2026-06-09 与西工大和西交大两位创业者畅谈：低空与储能领域 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484717&idx=1&sn=b89f3968be8bb13523e325c64f89f60a&chksm=f51d6f9bc26ae68d6d86a4cae74c4b6777dd41fe51ae174ac59b088428ec047e1674f45f1cfd#rd
+- 2026-05-25 创业你真的缺钱和资源吗？都不是。 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484620&idx=1&sn=5a20b6f7c3caa4626127771a497e4352&chksm=f51d6e7ac26ae76cca2e4aa783eac9ee21bc57e3497bbfc0db6dd14e46243e98c04bace52280#rd
+
+### 佛系观点 / Fo-series views (20)
+
+回归常识，做正确的事。慢下来，唠唠那些不追风的冷思考。 Slower essays. Common sense, and a refusal to chase the fashion.
+
+- 2026-11-09 楠得真心话 x 李佛访谈稿：让科研走出实验室 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485775&idx=1&sn=6b38957556fd138a468907ce55b19ede&chksm=f51d63f9c26aeaefad7c6c58e3e92871b6b1b5342a12cf3987a1b8fd8110353bdb0bd7c9c5ee#rd
+- 2026-11-04 写了200多天公众号，接下来写一个更实用的系列 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485748&idx=1&sn=b46ad6ac06f7c8ebeb70ca48b8a55ba8&chksm=f51d6382c26aea948b0dbe34e417fc7b8309e23b845c0a3798603eebb38d2620fc5e65966c3d#rd
+- 2026-10-27 创投没有大家想象的那么容易 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485715&idx=1&sn=f905ad1f258f6bb8bbce1f055e476314&chksm=f51d63a5c26aeab3f39423c4aa7dce5faa814640429a59b138f450edcb99d81dc05cb3e78258#rd
+- 2026-10-25 「李佛」这个名字的由来 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485705&idx=1&sn=2808a9454341a2345bceca7b31facb99&chksm=f51d63bfc26aeaa9af89a7edeec29dba7e10e19f9a7c92cccecaf56d0f35a59fde2a2b365c1f#rd
+- 2026-10-24 弱者才怕裸辞 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485695&idx=1&sn=ec887fcb08b013844920f396d89f79db&chksm=f51d6249c26aeb5fbcd33e021c5e33fe9b531998cf25b26bd98ac260a0db6cc82cb013dc77f9#rd
+- 2026-10-08 香港已经过了「煮饭仔」的创业年代 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485610&idx=1&sn=70e0e1cd2b567ed342fd9c92eda6f367&chksm=f51d621cc26aeb0aee2a84601d86924775f0c7dabdcaf2ff828f86b5fcca982f07a06f14e3b7#rd
+- 2026-09-29 投资人手记 | 2026年最后四分之一：打自己两巴掌 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485578&idx=1&sn=b7dd22099940fbe21b3784c274ff396d&chksm=f51d623cc26aeb2ab65b04e8db856fd264a3c228e7dc62c806f11eac9f6fefe48ad6b1036fea#rd
+- 2026-09-28 电影《奥德赛》是怎么教训投资人的 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485572&idx=1&sn=7dfefeab9a8a733e5a1de1cfc41ea20f&chksm=f51d6232c26aeb2492647e53eb1bc5293520fe1ff8fa51e47e71ec1a965394b91b174013824f#rd
+- 2026-09-02 何谓「渎则不告」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485339&idx=1&sn=be659b099238a3a19a8a5ec805a4c8e0&chksm=f51d6d2dc26ae43b62f0381dc2762c92631e2079efe22fa1d43eb2d49938f0a636fd58f08fba#rd
+- 2026-08-26 为啥好好一个投资人，要背着个帆布袋到处走？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485245&idx=1&sn=caacc221b5f2657560790ff44fd997e0&chksm=f51d6d8bc26ae49d6236375d064eb64c997155d14016f24f846c258de0ffeed2689143f1bca2#rd
+- 2026-08-21 VC可能都会有的一种职业病 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485229&idx=1&sn=050342ed8cd7ae8e3cdc6f1fb54174f4&chksm=f51d6d9bc26ae48d70c515b1d1b39431933a68f7dffd22422e02a4ad138221635ce8cf7d12a1#rd
+- 2026-07-09 为什么投资人不敢相信自己了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484970&idx=1&sn=f257dad01c608f39b3b4a243f2601e3b&chksm=f51d6c9cc26ae58a08d0ea5f0fd16c8e9c091dcf6726492e55f31c4689e5f9ea9c1b86a16a1a#rd
+- 2026-07-07 深度解析：跟不上市场热度？论医疗投资人的智识铠甲 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484964&idx=1&sn=3541a0fc46e282530eeeeb75cd4bdc1a&chksm=f51d6c92c26ae584946c46f66262baf3aef688cf628ba91db8c0cd13171a9e90df26174ffc0a#rd
+- 2026-06-28 为什么你要写公众号？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484889&idx=1&sn=c0365099bd322eff7430e58f76237af1&chksm=f51d6f6fc26ae6792c5ecdd23aadfcac5c5f64d484ee959c608c7c835a07f0a83196856ca9ed#rd
+- 2026-06-21 VC十思 | 新时代的非共识生意，该怎么做？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484812&idx=1&sn=0ef9470dbc598f55bf7bccdadbccab28&chksm=f51d6f3ac26ae62ccbf66f999f4ed150f3a3d7b06bea40fb8188984c1bfa57dcf94b73b691d6#rd
+- 2026-06-17 驾驭投资人：10匹马一起拉的马车，怎么才能不翻 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484792&idx=1&sn=470731573e59d60141746ed9926e48f6&chksm=f51d6fcec26ae6d82cb8164fc18b174fe7e59edd7b512706b3a61f2551293f86581df4946ba6#rd
+- 2026-06-12 高考之后 | 关于未来选择，VC的4个反常识视角 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484733&idx=1&sn=cd77ac93061d8c98c971a0e30eb62ecf&chksm=f51d6f8bc26ae69dc87beb2e126bf5e1246cfbfa8bf72848545bce0f061f660bc5a1867604ea#rd
+- 2026-04-04 聊聊职场生育歧视，看看什么才叫「为了下一代」的格局 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484090&idx=1&sn=77f5dddfc647228d6c9cae92f0b0ef07&chksm=f51d680cc26ae11a8b3038128a359a60e973c006d2e3f39ab0d6d5c18544ed3114f222f43b30#rd
+- 2026-02-17 马年寄语：愿科技可以温暖每一个具体的生命 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483702&idx=1&sn=1abf3dbab0e867780a23fb7a78099e5a&chksm=f51d6b80c26ae296da2762d7ddb2f37c77454157227409d1bbd96c3d1e7e67cb3bbbc576be06#rd
+- 2026-02-09 年末复盘 | 追风者与造风者 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483657&idx=1&sn=f6724e98017dc01f90ae700079d0b14c&chksm=f51d6bbfc26ae2a997cbb684e7c8a0b66c073500aaec365619365888dca3412c992572531dac#rd
+
+### 创投实战 / Venture practice (6)
+
+分享VC一线实战中的故事和思考。 Stories and lessons from live deals.
+
+- 2026-06-02 深度投后故事 | 手机镜头就能测血氧心率？PanopticAI的向上进取之路 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484675&idx=1&sn=8bf5d804da4752cbd1eebce8c17a905f&chksm=f51d6fb5c26ae6a333954a2c26ee28f6f033b3ec28e984f1b5f43d4ed4faba277e64ca190c8e#rd
+- 2026-03-14 超声脑机接口：与格式塔的结缘故事 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483809&idx=1&sn=51352c77d956ac2e51aeb7687b4f9f43&chksm=f51d6b17c26ae201192e2a1254a5202b03927fe23dea71d4ee4d9aaa5ea5b1751ee026d79798#rd
+- 2026-03-11 投后复盘 | 从星睿看香港的太空科技起航 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483774&idx=1&sn=1e3b1df1340f6e3ce6c19500c0bbb145&chksm=f51d6bc8c26ae2ded74ad84f27c416c2b22129f94a447b4c4560cc5bc6ee8ba8fa60a09d6b8a#rd
+- 2026-03-02 第一轮融资后，创始人一定要做好这件事 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483727&idx=1&sn=981bdf92e02f0a8c0bb983cb9ee74e18&chksm=f51d6bf9c26ae2efd6bea84ed30b0855dd7e631402b2d73ed82d4a2618f71289c15f5d0fc295#rd
+- 2026-02-27 三国有个人物，如果他出来创业，融资肯定没问题 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483718&idx=1&sn=865d167e412e1d37ec975b397601d87f&chksm=f51d6bf0c26ae2e6c317d0992593fc782a0321e7004f10e2edacd43a9dca678bec5bd7212e4d#rd
+- 2026-02-24 找投资不用看风水，但发BP真的要算“吉时” — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483710&idx=1&sn=79bc8b96495f4153f8de51a4a6761b98&chksm=f51d6b88c26ae29e2d0db32f7623258b97fe48fbf109479afefc86c513a7d43ae38d6d53b6ae#rd
+
+### 投资手记 / Investment notes (3)
+
+一些写在备忘录里的随笔思考。 Short notes that began as private jottings.
+
+- 2026-02-12 有一类创业者从不缺投资，因为这种味道： — 链接待补
+- 2026-02-11 VC看好什么样的创业者 — 链接待补
+- 2026-02-08 香港和新加坡，差的是那4000美元么 — 链接待补
+
+### 深度解读 / Deep dives (12)
+
+政策、架构与产业的深度分析。 Policy, structure, and industry, at length.
+
+- 2026-11-20 聊聊全球钱紧趋势下的香港定位 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485798&idx=1&sn=ceb821a80d571e3bae6e66e60d605626&chksm=f51d63d0c26aeac6ebb71ba30fab6a6fc77e9c7f14ed67900bcdf1fcfac3f1ecfdde21822247#rd
+- 2026-11-13 AI4S制药这么火，但真正值钱的到底是什么？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485786&idx=1&sn=ae8053b57cf20058afd96e9135ef8c4b&chksm=f51d63ecc26aeafa413d200a3747afaec3a961f11b5860560a03de562d6c6d4e12df8987c419#rd
+- 2026-10-22 奇绩被美制裁，只是水面上看得见的一角 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485688&idx=1&sn=40dacbe191f7a2e66e885662b8cf03fb&chksm=f51d624ec26aeb58c14bd5d6eded6ea17c750e28365f78cd30488f717d350a651a68af7fb1ff#rd
+- 2026-10-05 三家公司估值加起来5万亿，创投正在吞噬世界？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485604&idx=1&sn=c5057518f29b6a470d81007ff852f0f8&chksm=f51d6212c26aeb0412b82d77e96ac77dec861ddf64924cb2ac6f7508333a14a090cd28968621#rd
+- 2026-09-23 解读医药工业发展“十五五”规划：真正的信号，是四个字 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485553&idx=1&sn=e84f5d01e7537fb879eb1a5238db09c1&chksm=f51d62c7c26aebd16791da4fb8c7952f63ad5763a4b134bf13bd2693983d927c1a2dc3549995#rd
+- 2026-09-20 香港出了第一份五年规划 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485527&idx=1&sn=4d821fb02f1154e7bf3eb51ad52b4beb&chksm=f51d62e1c26aebf70e5c146eb3036b46afd1e9c7ff274f5bd442975ced5c629e68ee617e810e#rd
+- 2026-04-14 创业板第四套上市标准出来了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484194&idx=1&sn=f6bbcc212d799c4c079e64c1eaa544ab&chksm=f51d6994c26ae082458dcb05b38f431551e180309a8c3d66af8dc2e1b90bf45bcb134d76a7d8#rd
+- 2026-03-20 后红筹时代，VC/PE的退出路怎么走 | 李佛深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483881&idx=1&sn=20acdb0c8efcb0f22c7f4977460024d6&chksm=f51d6b5fc26ae249d339853c61b0d192443ca23462bdc840a2d5c9e5d16df81b373f65e0c3fb#rd
+- 2026-03-19 红筹架构的前世今生与2026拐点 | 李佛深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483872&idx=1&sn=de35518c400038212c4c6c4eba10a3ac&chksm=f51d6b56c26ae240b402ca19d2c206b74d9871d9c308de11f0b10103cf992c336fdd4baade11#rd
+- 2026-03-12 石油危机链式反应：中东战火的创投启示录 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483795&idx=1&sn=303ca0db4f84db8e2f27cd5a4f67fba6&chksm=f51d6b25c26ae2330e611ed2a4784ea2c4527611fe7bca7f76cae6b0bf51b093988517869ac0#rd
+- 2026-03-10 从追赶到定义：2026全国两会深度解读 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483769&idx=1&sn=c87b18b96be99c311c1489b05e92948c&chksm=f51d6bcfc26ae2d96ce6cc4c6d1f0578413064b1825f2a5b2b0120cb6738593dd15aa2301544#rd
+- 2026-03-05 FDA悄然松绑、爆款产品吸金十亿：香港正在成为细胞基因疗法的风暴眼？ — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483735&idx=1&sn=12514a43c9ad96cd91eedb05e5ca626a&chksm=f51d6be1c26ae2f7d7af02a485929b82a65f72c31e0f821d5bb5efb66b9cfca0d45e30bdc2bd#rd
+
+### 贴图合集 / Image essays (2)
+
+图文形式的专题内容。 Pieces told mainly in images.
+
+- 2026-07-30 香港植物药的未来契机（下） — 链接待补
+- 2026-07-06 植物药，中药和西药之外的「第三路径」 — 链接待补
+
+### “野路子” / “野路子” (14)
+
+分享一些“奇奇怪怪”的VC工作经验。 Unofficial, slightly odd lessons from the work of VC.
+
+- 2026-09-14 创投求贤令 • 坐标大湾区 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485461&idx=1&sn=23abba36e50aa651476e216fb152c558&chksm=f51d62a3c26aebb58f6a42d9c36f5b08c189648d5eeda34cc54f81a97391354b902a06950406#rd
+- 2026-08-19 《VC情商论》 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485224&idx=1&sn=2b91703deea06bee91c0e3325ed1c477&chksm=f51d6d9ec26ae488ede78af09bb29e2aeb53a667f0619d16c0692c19db82a85784b4bd7aca87#rd
+- 2026-07-31 有人说我张扬，我说或许你也没有资格低调 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485109&idx=1&sn=f6fe90229b06adee21dd88f033b17cae&chksm=f51d6c03c26ae5158502ca0a384b4ed7c6afb2fa9033c02f0ff54d11a91c51b529eb9a4d9fdb#rd
+- 2026-07-21 创投人的笔记：这个世界，就是需要「狂」 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485056&idx=1&sn=023551c7657d52e5974699d9b67fe929&chksm=f51d6c36c26ae5202dc42641a13e093d142595c47d501dc4161593b164e4d1545c63c12d0372#rd
+- 2026-07-14 VC野路子系列 | 聊聊人际关系中的“量子纠缠” (附招聘信息) — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247485001&idx=1&sn=ee0b77be6fd33ec3644f37956c196f8e&chksm=f51d6cffc26ae5e9f2ee78578555440df6291fb7846c04d73bbb70a6d76e5f48fc83a6087b2a#rd
+- 2026-05-27 给毕业生的野路子建议，看懂少走3年弯路 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484628&idx=1&sn=3849d640c51d49e1103b77c85ac70e1a&chksm=f51d6e62c26ae774d286c1378af1758a682b26e8330ed21cc74569ccac2414835ae833450dc0#rd
+- 2026-05-21 野路子·“人缘”是个被低估的东西 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484585&idx=1&sn=5a047eb5cfea3c37f4c2fe16519c2523&chksm=f51d6e1fc26ae7098a065cef65d0c31ae49b627edca22ce2e3d58dd13933fa6719187fd25ab5#rd
+- 2026-05-20 最近不小心让很多人辞职了 — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484570&idx=1&sn=09ea4855cf5677fa9d606d75cd346aa7&chksm=f51d6e2cc26ae73a6a6d788b6d1f86ec93c758a2fb4f3b56bd20515c0359791708f832872905#rd
+- 2026-04-01 你已见识这世界的广阔（附招聘信息） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247484046&idx=1&sn=dfeaf459b5467c038ada7c9c21e3735a&chksm=f51d6838c26ae12e42b53d6f633c4ade96adae4a1f1288496bb66c1514be9eb2064e6fe20f8c#rd
+- 2026-02-16 实习生转正后，我给出的3个上岗任务（三） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483696&idx=1&sn=07d746643f93e6d1161d9b0fa588065b&chksm=f51d6b86c26ae29053bfd15678ea4c668d2b73d7677b7de9d42eedcdcb06b51d47e4dd3c2db9#rd
+- 2026-02-15 实习生转正后，我给出的3个上岗任务（二） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483688&idx=1&sn=566f46a94e22863d80ddb4c9096d52f2&chksm=f51d6b9ec26ae2881037ccf29dbb9d861d6190cda3abf11ee43f501eceb9e348c0e39b6aa757#rd
+- 2026-02-14 实习生转正后，我给出的3个上岗任务（一） — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483683&idx=1&sn=f5f280851a010311a76cd59d29dcc770&chksm=f51d6b95c26ae28362d9b130144d16dd9416989ac0ef82a870dc3f2d481e6a43ba7c955e9972#rd
+- 2026-02-13 有一个野路子的方法助你进入VC / PE（二) — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483678&idx=1&sn=78b03575d619ac509cee866d388794b7&chksm=f51d6ba8c26ae2be5000dba5fb557749c995bf26225ebd9b0bd0cac3d62cc8c30c5b5c97d5ee#rd
+- 2026-02-10 有一个野路子的方法助你进入VC / PE（一) — https://mp.weixin.qq.com/s?__biz=MzcxMDExNTI4OQ==&mid=2247483666&idx=1&sn=e8443326164427d72133e88958cb860c&chksm=f51d6ba4c26ae2b29f3ab2767df9b946e59432e623d2ecb76ec7a0e46cf09ac715fa1ec6b3da#rd
