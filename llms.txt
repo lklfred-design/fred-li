@@ -35,8 +35,8 @@
 
 ## Site sections
 
-- Home: https://lklfred-design.github.io/fred-li/ — profile, investment focus, latest LinkedIn posts, 李佛创投笔记 (fund highlights plus all 190 articles, February–November 2026, at #popular), press & media coverage, FAQ, contact
-- Sitemap: https://lklfred-design.github.io/fred-li/sitemap.xml
+- Home: https://lifoventure.vc/ — profile, investment focus, latest LinkedIn posts, 李佛创投笔记 (fund highlights plus all 190 articles, February–November 2026, at #popular), press & media coverage, FAQ, contact
+- Sitemap: https://lifoventure.vc/sitemap.xml
 
 ## Selected press coverage
 

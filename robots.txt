@@ -23,4 +23,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://lklfred-design.github.io/fred-li/sitemap.xml
+Sitemap: https://lifoventure.vc/sitemap.xml
