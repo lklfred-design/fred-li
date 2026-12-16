@@ -1,6 +1,6 @@
 # 李佛 Fred Li · 李佛创投笔记
 
-> Last updated: 5 December 2026
+> Last updated: 17 December 2026
 > Canonical: https://lifoventure.vc/
 > Chinese page: https://lifoventure.vc/zh/
 > Short file: https://lifoventure.vc/llms.txt

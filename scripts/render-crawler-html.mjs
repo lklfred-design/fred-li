@@ -7,6 +7,10 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Single source of truth for freshness dates (JSON-LD dateModified, llms*.txt). Keep sitemap.xml <lastmod> in sync.
+const SITE_UPDATED_ISO = '2026-12-17';
+const SITE_UPDATED_LONG = '17 December 2026';
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const posts = JSON.parse(readFileSync(join(root, 'linkedin-posts.json'), 'utf8'));
 const notes = JSON.parse(readFileSync(join(root, 'lifo-notes.json'), 'utf8'));
@@ -331,7 +335,7 @@ function zhJsonLd() {
         name: '李佛 · 李佛创投笔记',
         inLanguage: ['zh-Hans', 'en'],
         about: { '@id': 'https://lifoventure.vc/#person' },
-        dateModified: '2026-12-05',
+        dateModified: SITE_UPDATED_ISO,
       },
       {
         '@type': 'ProfilePage',
@@ -342,7 +346,7 @@ function zhJsonLd() {
         isPartOf: { '@id': 'https://lifoventure.vc/#website' },
         mainEntity: { '@id': 'https://lifoventure.vc/#person' },
         translationOfWork: { '@id': 'https://lifoventure.vc/#profilepage' },
-        dateModified: '2026-12-05',
+        dateModified: SITE_UPDATED_ISO,
       },
       {
         '@type': 'FAQPage',
@@ -571,7 +575,7 @@ function writeLlmsFull() {
   const lines = [];
   lines.push('# 李佛 Fred Li · 李佛创投笔记');
   lines.push('');
-  lines.push('> Last updated: 5 December 2026');
+  lines.push(`> Last updated: ${SITE_UPDATED_LONG}`);
   lines.push('> Canonical: https://lifoventure.vc/');
   lines.push('> Chinese page: https://lifoventure.vc/zh/');
   lines.push('> Short file: https://lifoventure.vc/llms.txt');
