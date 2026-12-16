@@ -6,3 +6,6 @@ Built under the 李佛创投笔记 (Li Fo Venture Notes) brand. Static single-pa
 
 ## Local preview
 Open `index.html` in a browser.
+
+## Maintaining and publishing
+See [MAINTAINING.md](MAINTAINING.md). Every update takes two steps: `git push`, then `vercel deploy --prod`.
